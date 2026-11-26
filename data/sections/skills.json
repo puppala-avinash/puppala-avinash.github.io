@@ -1,0 +1,619 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Tech Stack",
+        "title_short_nav": "Tech Stack",
+        "title_long_prefix": "Explore",
+        "title_long": "My {{Tech Stack}}"
+      },
+      "zh": {
+        "title_short": "技术栈",
+        "title_short_nav": "技术栈",
+        "title_long_prefix": "探索",
+        "title_long": "我的{{技术栈}}"
+      },
+      "hi": {
+        "title_short": "तकनीकी कौशल",
+        "title_short_nav": "तकनीकी कौशल",
+        "title_long_prefix": "देखें",
+        "title_long": "मेरा {{टेक स्टैक}}"
+      },
+      "es": {
+        "title_short": "Tecnologías",
+        "title_short_nav": "Tecnologías",
+        "title_long_prefix": "Explora",
+        "title_long": "Mi {{stack tecnológico}}"
+      },
+      "ar": {
+        "title_short": "التقنيات",
+        "title_short_nav": "التقنيات",
+        "title_long_prefix": "استكشف",
+        "title_long": "{{مجموعة تقنياتي}}"
+      },
+      "te": {
+        "title_short": "సాంకేతిక నైపుణ్యాలు",
+        "title_short_nav": "సాంకేతిక నైపుణ్యాలు",
+        "title_long_prefix": "నా",
+        "title_long": "{{సాంకేతిక నైపుణ్యాలు}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleText",
+      "items": [
+        {
+          "id": 1,
+          "img": "images/content/article-text-image-skills.svg",
+          "label": "Web, mobile, and desktop experiences",
+          "locales": {
+            "en": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            },
+            "zh": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            },
+            "hi": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            },
+            "es": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            },
+            "ar": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            },
+            "te": {
+              "label": "Quality Engineering toolkit",
+              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 2,
+      "component": "ArticleStack",
+      "locales": {
+        "en": {
+          "title": "{{Automation}}"
+        },
+        "zh": {
+          "title": "{{Automation}}"
+        },
+        "hi": {
+          "title": "{{Automation}}"
+        },
+        "es": {
+          "title": "{{Automation}}"
+        },
+        "ar": {
+          "title": "{{Automation}}"
+        },
+        "te": {
+          "title": "{{Automation}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-vial",
+          "locales": {
+            "en": {
+              "title": "Playwright"
+            },
+            "zh": {
+              "title": "Playwright"
+            },
+            "hi": {
+              "title": "Playwright"
+            },
+            "es": {
+              "title": "Playwright"
+            },
+            "ar": {
+              "title": "Playwright"
+            },
+            "te": {
+              "title": "Playwright"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-brands fa-js",
+          "locales": {
+            "en": {
+              "title": "JavaScript"
+            },
+            "zh": {
+              "title": "JavaScript"
+            },
+            "hi": {
+              "title": "JavaScript"
+            },
+            "es": {
+              "title": "JavaScript"
+            },
+            "ar": {
+              "title": "JavaScript"
+            },
+            "te": {
+              "title": "JavaScript"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-cubes",
+          "locales": {
+            "en": {
+              "title": "Page Object Model (POM)"
+            },
+            "zh": {
+              "title": "Page Object Model (POM)"
+            },
+            "hi": {
+              "title": "Page Object Model (POM)"
+            },
+            "es": {
+              "title": "Page Object Model (POM)"
+            },
+            "ar": {
+              "title": "Page Object Model (POM)"
+            },
+            "te": {
+              "title": "Page Object Model (POM)"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 3,
+      "component": "ArticleStack",
+      "locales": {
+        "en": {
+          "title": "{{Performance Testing}}"
+        },
+        "zh": {
+          "title": "{{Performance Testing}}"
+        },
+        "hi": {
+          "title": "{{Performance Testing}}"
+        },
+        "es": {
+          "title": "{{Performance Testing}}"
+        },
+        "ar": {
+          "title": "{{Performance Testing}}"
+        },
+        "te": {
+          "title": "{{Performance Testing}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-gauge-high",
+          "locales": {
+            "en": {
+              "title": "Apache JMeter"
+            },
+            "zh": {
+              "title": "Apache JMeter"
+            },
+            "hi": {
+              "title": "Apache JMeter"
+            },
+            "es": {
+              "title": "Apache JMeter"
+            },
+            "ar": {
+              "title": "Apache JMeter"
+            },
+            "te": {
+              "title": "Apache JMeter"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-chart-line",
+          "locales": {
+            "en": {
+              "title": "BlazeMeter"
+            },
+            "zh": {
+              "title": "BlazeMeter"
+            },
+            "hi": {
+              "title": "BlazeMeter"
+            },
+            "es": {
+              "title": "BlazeMeter"
+            },
+            "ar": {
+              "title": "BlazeMeter"
+            },
+            "te": {
+              "title": "BlazeMeter"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-cloud",
+          "locales": {
+            "en": {
+              "title": "Azure Load Testing"
+            },
+            "zh": {
+              "title": "Azure Load Testing"
+            },
+            "hi": {
+              "title": "Azure Load Testing"
+            },
+            "es": {
+              "title": "Azure Load Testing"
+            },
+            "ar": {
+              "title": "Azure Load Testing"
+            },
+            "te": {
+              "title": "Azure Load Testing"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 4,
+      "component": "ArticleStack",
+      "locales": {
+        "en": {
+          "title": "{{API & Database}}"
+        },
+        "zh": {
+          "title": "{{API & Database}}"
+        },
+        "hi": {
+          "title": "{{API & Database}}"
+        },
+        "es": {
+          "title": "{{API & Database}}"
+        },
+        "ar": {
+          "title": "{{API & Database}}"
+        },
+        "te": {
+          "title": "{{API & Database}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-plug",
+          "locales": {
+            "en": {
+              "title": "API Testing"
+            },
+            "zh": {
+              "title": "API Testing"
+            },
+            "hi": {
+              "title": "API Testing"
+            },
+            "es": {
+              "title": "API Testing"
+            },
+            "ar": {
+              "title": "API Testing"
+            },
+            "te": {
+              "title": "API Testing"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-database",
+          "locales": {
+            "en": {
+              "title": "Microsoft SQL Server"
+            },
+            "zh": {
+              "title": "Microsoft SQL Server"
+            },
+            "hi": {
+              "title": "Microsoft SQL Server"
+            },
+            "es": {
+              "title": "Microsoft SQL Server"
+            },
+            "ar": {
+              "title": "Microsoft SQL Server"
+            },
+            "te": {
+              "title": "Microsoft SQL Server"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-database",
+          "locales": {
+            "en": {
+              "title": "SQL Queries"
+            },
+            "zh": {
+              "title": "SQL Queries"
+            },
+            "hi": {
+              "title": "SQL Queries"
+            },
+            "es": {
+              "title": "SQL Queries"
+            },
+            "ar": {
+              "title": "SQL Queries"
+            },
+            "te": {
+              "title": "SQL Queries"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 5,
+      "component": "ArticleStack",
+      "locales": {
+        "en": {
+          "title": "{{Test Management}}"
+        },
+        "zh": {
+          "title": "{{Test Management}}"
+        },
+        "hi": {
+          "title": "{{Test Management}}"
+        },
+        "es": {
+          "title": "{{Test Management}}"
+        },
+        "ar": {
+          "title": "{{Test Management}}"
+        },
+        "te": {
+          "title": "{{Test Management}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-list-check",
+          "locales": {
+            "en": {
+              "title": "OpenProject"
+            },
+            "zh": {
+              "title": "OpenProject"
+            },
+            "hi": {
+              "title": "OpenProject"
+            },
+            "es": {
+              "title": "OpenProject"
+            },
+            "ar": {
+              "title": "OpenProject"
+            },
+            "te": {
+              "title": "OpenProject"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-bug",
+          "locales": {
+            "en": {
+              "title": "Mantis BT"
+            },
+            "zh": {
+              "title": "Mantis BT"
+            },
+            "hi": {
+              "title": "Mantis BT"
+            },
+            "es": {
+              "title": "Mantis BT"
+            },
+            "ar": {
+              "title": "Mantis BT"
+            },
+            "te": {
+              "title": "Mantis BT"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-list-check",
+          "locales": {
+            "en": {
+              "title": "Team Foundation Server (TFS)"
+            },
+            "zh": {
+              "title": "Team Foundation Server (TFS)"
+            },
+            "hi": {
+              "title": "Team Foundation Server (TFS)"
+            },
+            "es": {
+              "title": "Team Foundation Server (TFS)"
+            },
+            "ar": {
+              "title": "Team Foundation Server (TFS)"
+            },
+            "te": {
+              "title": "Team Foundation Server (TFS)"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-solid fa-code",
+          "locales": {
+            "en": {
+              "title": "Visual Studio Code"
+            },
+            "zh": {
+              "title": "Visual Studio Code"
+            },
+            "hi": {
+              "title": "Visual Studio Code"
+            },
+            "es": {
+              "title": "Visual Studio Code"
+            },
+            "ar": {
+              "title": "Visual Studio Code"
+            },
+            "te": {
+              "title": "Visual Studio Code"
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": 6,
+      "component": "ArticleStack",
+      "locales": {
+        "en": {
+          "title": "{{Methods & Platforms}}"
+        },
+        "zh": {
+          "title": "{{Methods & Platforms}}"
+        },
+        "hi": {
+          "title": "{{Methods & Platforms}}"
+        },
+        "es": {
+          "title": "{{Methods & Platforms}}"
+        },
+        "ar": {
+          "title": "{{Methods & Platforms}}"
+        },
+        "te": {
+          "title": "{{Methods & Platforms}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-people-group",
+          "locales": {
+            "en": {
+              "title": "Agile / Scrum"
+            },
+            "zh": {
+              "title": "Agile / Scrum"
+            },
+            "hi": {
+              "title": "Agile / Scrum"
+            },
+            "es": {
+              "title": "Agile / Scrum"
+            },
+            "ar": {
+              "title": "Agile / Scrum"
+            },
+            "te": {
+              "title": "Agile / Scrum"
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-arrows-rotate",
+          "locales": {
+            "en": {
+              "title": "SDLC / STLC"
+            },
+            "zh": {
+              "title": "SDLC / STLC"
+            },
+            "hi": {
+              "title": "SDLC / STLC"
+            },
+            "es": {
+              "title": "SDLC / STLC"
+            },
+            "ar": {
+              "title": "SDLC / STLC"
+            },
+            "te": {
+              "title": "SDLC / STLC"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-brands fa-windows",
+          "locales": {
+            "en": {
+              "title": "Windows"
+            },
+            "zh": {
+              "title": "Windows"
+            },
+            "hi": {
+              "title": "Windows"
+            },
+            "es": {
+              "title": "Windows"
+            },
+            "ar": {
+              "title": "Windows"
+            },
+            "te": {
+              "title": "Windows"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-brands fa-linux",
+          "locales": {
+            "en": {
+              "title": "Linux"
+            },
+            "zh": {
+              "title": "Linux"
+            },
+            "hi": {
+              "title": "Linux"
+            },
+            "es": {
+              "title": "Linux"
+            },
+            "ar": {
+              "title": "Linux"
+            },
+            "te": {
+              "title": "Linux"
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

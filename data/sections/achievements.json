@@ -1,0 +1,106 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Achievements",
+        "title_short_nav": "Achievements",
+        "title_long_prefix": "Here are my",
+        "title_long": "Career {{Achievements}}"
+      },
+      "zh": {
+        "title_short": "成就",
+        "title_short_nav": "成就",
+        "title_long_prefix": "以下是我的",
+        "title_long": "职业{{成就}}"
+      },
+      "hi": {
+        "title_short": "उपलब्धियाँ",
+        "title_short_nav": "उपलब्धियाँ",
+        "title_long_prefix": "यहाँ मेरी",
+        "title_long": "करियर की {{उपलब्धियाँ}}"
+      },
+      "es": {
+        "title_short": "Logros",
+        "title_short_nav": "Logros",
+        "title_long_prefix": "Estos son mis",
+        "title_long": "{{Logros}} profesionales"
+      },
+      "ar": {
+        "title_short": "الإنجازات",
+        "title_short_nav": "الإنجازات",
+        "title_long_prefix": "إليك",
+        "title_long": "{{إنجازاتي}} المهنية"
+      },
+      "te": {
+        "title_short": "విజయాలు",
+        "title_short_nav": "విజయాలు",
+        "title_long_prefix": "నా",
+        "title_long": "వృత్తిపరమైన {{విజయాలు}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 1,
+      "component": "ArticleCards",
+      "locales": {
+        "en": {
+          "title": "Awards & {{Recognition}}"
+        },
+        "zh": {
+          "title": "奖项与{{认可}}"
+        },
+        "hi": {
+          "title": "पुरस्कार और {{सम्मान}}"
+        },
+        "es": {
+          "title": "Premios y {{reconocimientos}}"
+        },
+        "ar": {
+          "title": "الجوائز و{{التقدير}}"
+        },
+        "te": {
+          "title": "పురస్కారాలు & {{గుర్తింపు}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-award",
+          "locales": {
+            "en": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            },
+            "zh": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            },
+            "hi": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            },
+            "es": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            },
+            "ar": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            },
+            "te": {
+              "title": "{{SPOT Award}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

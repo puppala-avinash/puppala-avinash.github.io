@@ -1,0 +1,82 @@
+{
+  "name": "Puppala Surya Avinash",
+  "profilePictureUrl": "images/content/pfp-{theme}.png",
+  "resumePdfUrl": "pdf/resume.pdf",
+  "statusCircleVisible": true,
+  "statusCircleVariant": "available",
+  "statusCircleHoverMessage": "status_message_available_for_freelance",
+  "locales": {
+    "en": {
+      "localized_name": "Puppala Surya Avinash",
+      "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    },
+    "zh": {
+      "localized_name": "Puppala Surya Avinash",
+      "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    },
+    "hi": {
+      "localized_name": "पुप्पला सूर्या अविनाश",
+      "localized_name_stylized": "<strong>{{पुप्पला सूर्या अविनाश}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    },
+    "es": {
+      "localized_name": "Puppala Surya Avinash",
+      "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    },
+    "ar": {
+      "localized_name": "ببالا سوريا أفيناش",
+      "localized_name_stylized": "<strong>{{ببالا سوريا أفيناش}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    },
+    "te": {
+      "localized_name": "పుప్పల సూర్య అవినాష్",
+      "localized_name_stylized": "<strong>{{పుప్పల సూర్య అవినాష్}}</strong>",
+      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "roles": [
+        "Associate QE Manager",
+        "Quality Engineering Lead",
+        "Test Automation Lead",
+        "Healthcare QA Specialist",
+        "Playwright Automation Engineer"
+      ]
+    }
+  }
+}

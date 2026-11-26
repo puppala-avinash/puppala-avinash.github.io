@@ -1,0 +1,100 @@
+{
+    "categories": [
+        {
+            "id": "profile",
+            "faIcon": "fa-regular fa-user",
+            "locales": {
+                "en": {
+                    "title": "Profile"
+                },
+                "zh": {
+                    "title": "个人资料"
+                },
+                "hi": {
+                    "title": "प्रोफ़ाइल"
+                },
+                "es": {
+                    "title": "Perfil"
+                },
+                "ar": {
+                    "title": "الملف الشخصي"
+                },
+                "te": {
+                    "title": "ప్రొఫైల్"
+                }
+            }
+        },
+        {
+            "id": "background",
+            "faIcon": "fa-regular fa-clock",
+            "locales": {
+                "en": {
+                    "title": "History"
+                },
+                "zh": {
+                    "title": "经历"
+                },
+                "hi": {
+                    "title": "पृष्ठभूमि"
+                },
+                "es": {
+                    "title": "Trayectoria"
+                },
+                "ar": {
+                    "title": "المسيرة"
+                },
+                "te": {
+                    "title": "వృత్తి ప్రయాణం"
+                }
+            }
+        },
+        {
+            "id": "showcase",
+            "faIcon": "pi pi-images",
+            "locales": {
+                "en": {
+                    "title": "Showcase"
+                },
+                "zh": {
+                    "title": "作品展示"
+                },
+                "hi": {
+                    "title": "कार्य प्रदर्शन"
+                },
+                "es": {
+                    "title": "Proyectos"
+                },
+                "ar": {
+                    "title": "الأعمال"
+                },
+                "te": {
+                    "title": "ప్రాజెక్టులు"
+                }
+            }
+        },
+        {
+            "id": "contact",
+            "faIcon": "fa-regular fa-envelope",
+            "locales": {
+                "en": {
+                    "title": "Contact"
+                },
+                "zh": {
+                    "title": "联系"
+                },
+                "hi": {
+                    "title": "संपर्क"
+                },
+                "es": {
+                    "title": "Contacto"
+                },
+                "ar": {
+                    "title": "التواصل"
+                },
+                "te": {
+                    "title": "సంప్రదింపు"
+                }
+            }
+        }
+    ]
+}

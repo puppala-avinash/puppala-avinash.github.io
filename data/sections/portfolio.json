@@ -1,0 +1,352 @@
+{
+  "title": {
+    "locales": {
+      "en": {
+        "title_short": "Portfolio",
+        "title_short_nav": "Portfolio",
+        "title_long_prefix": "Take a look at",
+        "title_long": "My {{Portfolio}}"
+      },
+      "zh": {
+        "title_short": "作品集",
+        "title_short_nav": "作品集",
+        "title_long_prefix": "欢迎查看",
+        "title_long": "我的{{作品集}}"
+      },
+      "hi": {
+        "title_short": "पोर्टफोलियो",
+        "title_short_nav": "पोर्टफोलियो",
+        "title_long_prefix": "देखें",
+        "title_long": "मेरा {{पोर्टफोलियो}}"
+      },
+      "es": {
+        "title_short": "Proyectos",
+        "title_short_nav": "Proyectos",
+        "title_long_prefix": "Echa un vistazo a",
+        "title_long": "Mi {{portafolio}}"
+      },
+      "ar": {
+        "title_short": "معرض الأعمال",
+        "title_short_nav": "الأعمال",
+        "title_long_prefix": "ألقِ نظرة على",
+        "title_long": "{{معرض أعمالي}}"
+      },
+      "te": {
+        "title_short": "ప్రాజెక్టులు",
+        "title_short_nav": "ప్రాజెక్టులు",
+        "title_long_prefix": "నా",
+        "title_long": "{{పోర్ట్‌ఫోలియో}}"
+      }
+    }
+  },
+  "articles": [
+    {
+      "id": 2,
+      "component": "ArticlePortfolio",
+      "locales": {
+        "en": {
+          "title": "Selected {{Projects}}"
+        },
+        "zh": {
+          "title": "{{精选项目}}"
+        },
+        "hi": {
+          "title": "{{चुनिंदा प्रोजेक्ट}}"
+        },
+        "es": {
+          "title": "{{Proyectos destacados}}"
+        },
+        "ar": {
+          "title": "{{مشاريع مختارة}}"
+        },
+        "te": {
+          "title": "ఎంచుకున్న {{ప్రాజెక్టులు}}"
+        }
+      },
+      "items": [
+        {
+          "id": 1,
+          "faIcon": "fa-solid fa-calendar-check",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "bgLight": "#0F766E",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            },
+            "zh": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            },
+            "hi": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            },
+            "es": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            },
+            "ar": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            },
+            "te": {
+              "title": "{{Consumer Directed Health (CDH)}}",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "tags": [
+                "Healthcare",
+                "Benefits",
+                "E2E Testing",
+                "Quality Engineering"
+              ]
+            }
+          }
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-train",
+          "faIconColors": {
+            "bg": "#1D4ED8",
+            "bgLight": "#1D4ED8",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            },
+            "zh": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            },
+            "hi": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            },
+            "es": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            },
+            "ar": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            },
+            "te": {
+              "title": "{{On Boarding Pro}}",
+              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "tags": [
+                "Healthcare",
+                "Configuration",
+                "Integration Testing"
+              ]
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-solid fa-video",
+          "faIconColors": {
+            "bg": "#6D28D9",
+            "bgLight": "#6D28D9",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            },
+            "zh": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            },
+            "hi": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            },
+            "es": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            },
+            "ar": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            },
+            "te": {
+              "title": "{{Benefits Pro App}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "tags": [
+                "Web",
+                "Mobile",
+                "Healthcare",
+                "OTC"
+              ]
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-solid fa-map-location-dot",
+          "faIconColors": {
+            "bg": "#BE123C",
+            "bgLight": "#BE123C",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            },
+            "zh": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            },
+            "hi": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            },
+            "es": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            },
+            "ar": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            },
+            "te": {
+              "title": "{{Member Experience Portal}}",
+              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "tags": [
+                "Healthcare",
+                "Functional Testing",
+                "Regression",
+                "E2E"
+              ]
+            }
+          }
+        }
+      ]
+    }
+  ]
+}

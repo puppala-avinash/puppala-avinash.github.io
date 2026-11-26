@@ -126,60 +126,132 @@
               "label": "Phone"
             },
             "zh": {
-              "title": "Phone",
-              "label": "Phone"
+              "title": "电话",
+              "label": "电话"
             },
             "hi": {
-              "title": "Phone",
-              "label": "Phone"
+              "title": "फ़ोन",
+              "label": "फ़ोन"
             },
             "es": {
-              "title": "Phone",
-              "label": "Phone"
+              "title": "Teléfono",
+              "label": "Teléfono"
             },
             "ar": {
-              "title": "Phone",
-              "label": "Phone"
+              "title": "الهاتف",
+              "label": "الهاتف"
             },
             "te": {
-              "title": "Phone",
-              "label": "Phone"
+              "title": "ఫోన్",
+              "label": "ఫోన్"
             }
           }
         },
         {
           "id": 2,
-          "faIcon": "fa-brands fa-whatsapp",
+          "faIcon": "fa-solid fa-envelope",
           "label": "puppala@suryaavinash.com",
           "link": {
             "href": "mailto:puppala@suryaavinash.com",
-            "tooltipString": "open_website"
+            "tooltipString": "email_me"
           },
-          "copyToClipboardButton": false,
+          "copyToClipboardButton": true,
           "locales": {
             "en": {
               "title": "E-mail",
               "label": "E-mail"
             },
             "zh": {
-              "title": "E-mail",
-              "label": "E-mail"
+              "title": "电子邮件",
+              "label": "电子邮件"
             },
             "hi": {
-              "title": "E-mail",
-              "label": "E-mail"
+              "title": "ईमेल",
+              "label": "ईमेल"
             },
             "es": {
-              "title": "E-mail",
-              "label": "E-mail"
+              "title": "Correo electrónico",
+              "label": "Correo electrónico"
             },
             "ar": {
-              "title": "E-mail",
-              "label": "E-mail"
+              "title": "البريد الإلكتروني",
+              "label": "البريد الإلكتروني"
             },
             "te": {
-              "title": "E-mail",
-              "label": "E-mail"
+              "title": "ఇమెయిల్",
+              "label": "ఇమెయిల్"
+            }
+          }
+        },
+        {
+          "id": 3,
+          "faIcon": "fa-brands fa-whatsapp",
+          "label": "+91-9032999910",
+          "link": {
+            "href": "https://wa.me/919032999910",
+            "tooltipString": "open_website"
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "WhatsApp",
+              "label": "WhatsApp"
+            },
+            "zh": {
+              "title": "WhatsApp 联系方式",
+              "label": "WhatsApp 联系方式"
+            },
+            "hi": {
+              "title": "व्हाट्सऐप",
+              "label": "व्हाट्सऐप"
+            },
+            "es": {
+              "title": "WhatsApp",
+              "label": "WhatsApp"
+            },
+            "ar": {
+              "title": "واتساب",
+              "label": "واتساب"
+            },
+            "te": {
+              "title": "వాట్సాప్",
+              "label": "వాట్సాప్"
+            }
+          }
+        },
+        {
+          "id": 4,
+          "faIcon": "fa-brands fa-linkedin",
+          "label": "linkedin.com/in/puppala-surya-avinash-840047106",
+          "link": {
+            "href": "https://www.linkedin.com/in/puppala-surya-avinash-840047106",
+            "tooltipString": "open_website"
+          },
+          "copyToClipboardButton": false,
+          "locales": {
+            "en": {
+              "title": "LinkedIn",
+              "label": "LinkedIn"
+            },
+            "zh": {
+              "title": "领英主页",
+              "label": "领英主页"
+            },
+            "hi": {
+              "title": "लिंक्डइन प्रोफ़ाइल",
+              "label": "लिंक्डइन प्रोफ़ाइल"
+            },
+            "es": {
+              "title": "Perfil de LinkedIn",
+              "label": "Perfil de LinkedIn"
+            },
+            "ar": {
+              "title": "ملف LinkedIn",
+              "label": "ملف LinkedIn"
+            },
+            "te": {
+              "title": "లింక్డ్‌ఇన్ ప్రొఫైల్",
+              "label": "లింక్డ్‌ఇన్ ప్రొఫైల్"
             }
           }
         }

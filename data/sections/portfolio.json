@@ -66,7 +66,7 @@
       "items": [
         {
           "id": 1,
-          "faIcon": "fa-solid fa-calendar-check",
+          "faIcon": "fa-solid fa-wallet",
           "faIconColors": {
             "bg": "#0F766E",
             "bgLight": "#0F766E",
@@ -76,69 +76,69 @@
           "locales": {
             "en": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan-specific rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
               "tags": [
                 "Healthcare",
-                "Benefits",
+                "Benefits Administration",
                 "E2E Testing",
                 "Quality Engineering"
               ]
             },
             "zh": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>负责美国医疗福利管理解决方案的质量工程，验证 HRA、HSA、FSA、LPFSA 和 DCFSA 的计划规则及端到端工作流。",
               "tags": [
-                "Healthcare",
-                "Benefits",
-                "E2E Testing",
-                "Quality Engineering"
+                "医疗健康",
+                "福利管理",
+                "端到端测试",
+                "质量工程"
               ]
             },
             "hi": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>अमेरिकी हेल्थकेयर लाभ प्रशासन समाधान के लिए क्वालिटी इंजीनियरिंग का नेतृत्व किया। HRA, HSA, FSA, LPFSA और DCFSA के प्लान नियमों तथा एंड-टू-एंड वर्कफ़्लो का सत्यापन किया।",
               "tags": [
-                "Healthcare",
-                "Benefits",
-                "E2E Testing",
-                "Quality Engineering"
+                "हेल्थकेयर",
+                "लाभ प्रशासन",
+                "E2E परीक्षण",
+                "क्वालिटी इंजीनियरिंग"
               ]
             },
             "es": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>Lideré la ingeniería de calidad de una solución estadounidense de administración de beneficios de salud. Validé reglas de planes y flujos de extremo a extremo para HRA, HSA, FSA, LPFSA y DCFSA.</p>",
               "tags": [
-                "Healthcare",
-                "Benefits",
-                "E2E Testing",
-                "Quality Engineering"
+                "Salud",
+                "Administración de beneficios",
+                "Pruebas E2E",
+                "Ingeniería de calidad"
               ]
             },
             "ar": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>قدت هندسة الجودة لحل أمريكي لإدارة مزايا الرعاية الصحية. تحققت من قواعد الخطط ومسارات العمل من البداية إلى النهاية لـ HRA وHSA وFSA وLPFSA وDCFSA.</p>",
               "tags": [
-                "Healthcare",
-                "Benefits",
-                "E2E Testing",
-                "Quality Engineering"
+                "الرعاية الصحية",
+                "إدارة المزايا",
+                "اختبار E2E",
+                "هندسة الجودة"
               ]
             },
             "te": {
               "title": "{{Consumer Directed Health (CDH)}}",
-              "text": "<p>Led quality engineering for a US healthcare benefits administration solution. Validated plan rules and end-to-end workflows for HRA, HSA, FSA, LPFSA, and DCFSA.</p>",
+              "text": "<p>US హెల్త్‌కేర్ బెనిఫిట్స్ నిర్వహణ పరిష్కారానికి క్వాలిటీ ఇంజినీరింగ్ నాయకత్వం వహించాను. HRA, HSA, FSA, LPFSA, DCFSA ప్లాన్ నియమాలు మరియు ఎండ్-టు-ఎండ్ వర్క్‌ఫ్లోలను ధృవీకరించాను.</p>",
               "tags": [
-                "Healthcare",
-                "Benefits",
-                "E2E Testing",
-                "Quality Engineering"
+                "హెల్త్‌కేర్",
+                "బెనిఫిట్స్ నిర్వహణ",
+                "E2E పరీక్ష",
+                "క్వాలిటీ ఇంజినీరింగ్"
               ]
             }
           }
         },
         {
           "id": 2,
-          "faIcon": "fa-solid fa-train",
+          "faIcon": "fa-solid fa-clipboard-check",
           "faIconColors": {
             "bg": "#1D4ED8",
             "bgLight": "#1D4ED8",
@@ -148,7 +148,7 @@
           "locales": {
             "en": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>Led testing for a centralized configuration application supporting multiple healthcare products. Validated site and benefits configuration workflows and assessed cross-application impact.</p>",
               "tags": [
                 "Healthcare",
                 "Configuration",
@@ -157,54 +157,54 @@
             },
             "zh": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>负责支持多个医疗健康产品的集中式配置应用测试，验证站点和福利配置流程，并评估跨应用影响。",
               "tags": [
-                "Healthcare",
-                "Configuration",
-                "Integration Testing"
+                "医疗健康",
+                "配置",
+                "集成测试"
               ]
             },
             "hi": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>कई हेल्थकेयर उत्पादों को समर्थन देने वाले केंद्रीकृत कॉन्फ़िगरेशन ऐप का परीक्षण किया। साइट और लाभ कॉन्फ़िगरेशन वर्कफ़्लो सत्यापित किए और विभिन्न ऐप पर प्रभाव का आकलन किया।",
               "tags": [
-                "Healthcare",
-                "Configuration",
-                "Integration Testing"
+                "हेल्थकेयर",
+                "कॉन्फ़िगरेशन",
+                "इंटीग्रेशन परीक्षण"
               ]
             },
             "es": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>Lideré las pruebas de una aplicación centralizada de configuración que da soporte a varios productos de salud. Validé la configuración de sitios y beneficios y evalué el impacto entre aplicaciones.</p>",
               "tags": [
-                "Healthcare",
-                "Configuration",
-                "Integration Testing"
+                "Salud",
+                "Configuración",
+                "Pruebas de integración"
               ]
             },
             "ar": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>قدت اختبار تطبيق مركزي للإعداد والتهيئة يدعم عدة منتجات للرعاية الصحية. تحققت من إعداد المواقع والمزايا وقيّمت التأثير بين التطبيقات.</p>",
               "tags": [
-                "Healthcare",
-                "Configuration",
-                "Integration Testing"
+                "الرعاية الصحية",
+                "التهيئة",
+                "اختبار التكامل"
               ]
             },
             "te": {
               "title": "{{On Boarding Pro}}",
-              "text": "<p>Led testing for centralized configuration supporting multiple healthcare applications, including site and benefits configuration and cross-application impact.</p>",
+              "text": "<p>అనేక హెల్త్‌కేర్ ఉత్పత్తులకు మద్దతిచ్చే కేంద్రీకృత కాన్ఫిగరేషన్ అప్లికేషన్ పరీక్షలకు నాయకత్వం వహించాను. సైట్, బెనిఫిట్స్ కాన్ఫిగరేషన్ వర్క్‌ఫ్లోలను ధృవీకరించి అప్లికేషన్‌ల మధ్య ప్రభావాన్ని అంచనా వేశాను.</p>",
               "tags": [
-                "Healthcare",
-                "Configuration",
-                "Integration Testing"
+                "హెల్త్‌కేర్",
+                "కాన్ఫిగరేషన్",
+                "ఇంటిగ్రేషన్ పరీక్ష"
               ]
             }
           }
         },
         {
           "id": 3,
-          "faIcon": "fa-solid fa-video",
+          "faIcon": "fa-solid fa-hand-holding-dollar",
           "faIconColors": {
             "bg": "#6D28D9",
             "bgLight": "#6D28D9",
@@ -213,70 +213,76 @@
           },
           "locales": {
             "en": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursement features, integrations, and cross-platform functionality.</p>",
               "tags": [
+                "Healthcare",
                 "Web",
                 "Mobile",
-                "Healthcare",
-                "OTC"
+                "OTC",
+                "Regression Testing"
               ]
             },
             "zh": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>负责 Web 和移动端福利应用的质量工程，验证 OTC 产品流程、报销功能、集成和跨平台功能。",
               "tags": [
+                "医疗健康",
                 "Web",
-                "Mobile",
-                "Healthcare",
-                "OTC"
+                "移动端",
+                "OTC",
+                "回归测试"
               ]
             },
             "hi": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>वेब और मोबाइल लाभ ऐप्लिकेशन की क्वालिटी इंजीनियरिंग का नेतृत्व किया। OTC उत्पाद वर्कफ़्लो, प्रतिपूर्ति सुविधाओं, इंटीग्रेशन और क्रॉस-प्लेटफ़ॉर्म कार्यक्षमता का सत्यापन किया।",
               "tags": [
-                "Web",
-                "Mobile",
-                "Healthcare",
-                "OTC"
+                "हेल्थकेयर",
+                "वेब",
+                "मोबाइल",
+                "OTC",
+                "रिग्रेशन परीक्षण"
               ]
             },
             "es": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>Lideré la ingeniería de calidad de aplicaciones de beneficios web y móviles. Validé flujos de productos OTC, reembolsos, integraciones y funcionamiento multiplataforma.</p>",
               "tags": [
+                "Salud",
                 "Web",
-                "Mobile",
-                "Healthcare",
-                "OTC"
+                "Móvil",
+                "OTC",
+                "Pruebas de regresión"
               ]
             },
             "ar": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>قدت هندسة الجودة لتطبيقات المزايا على الويب والجوال، مع التحقق من مسارات منتجات OTC وميزات الاسترداد والتكاملات والعمل عبر المنصات.</p>",
               "tags": [
-                "Web",
-                "Mobile",
-                "Healthcare",
-                "OTC"
+                "الرعاية الصحية",
+                "الويب",
+                "الجوال",
+                "OTC",
+                "اختبار انحداري"
               ]
             },
             "te": {
-              "title": "{{Benefits Pro App}}",
-              "text": "<p>Led quality engineering across web and mobile benefits applications, validating OTC product workflows, reimbursements, integrations, and cross-platform behavior.</p>",
+              "title": "{{Benefits Pro App — Web & Mobile}}",
+              "text": "<p>వెబ్, మొబైల్ బెనిఫిట్స్ అప్లికేషన్‌ల క్వాలిటీ ఇంజినీరింగ్‌కు నాయకత్వం వహించాను. OTC ఉత్పత్తి వర్క్‌ఫ్లోలు, రీయింబర్స్‌మెంట్ ఫీచర్లు, ఇంటిగ్రేషన్‌లు, క్రాస్-ప్లాట్‌ఫారమ్ పనితీరును ధృవీకరించాను.</p>",
               "tags": [
-                "Web",
-                "Mobile",
-                "Healthcare",
-                "OTC"
+                "హెల్త్‌కేర్",
+                "వెబ్",
+                "మొబైల్",
+                "OTC",
+                "రిగ్రెషన్ పరీక్ష"
               ]
             }
           }
         },
         {
           "id": 4,
-          "faIcon": "fa-solid fa-map-location-dot",
+          "faIcon": "fa-solid fa-headset",
           "faIconColors": {
             "bg": "#BE123C",
             "bgLight": "#BE123C",
@@ -286,62 +292,362 @@
           "locales": {
             "en": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>Led testing for a call-center application used to assist members. Validated member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
               "tags": [
                 "Healthcare",
+                "Call Center",
                 "Functional Testing",
-                "Regression",
-                "E2E"
+                "E2E Testing"
               ]
             },
             "zh": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>负责呼叫中心应用测试，验证会员互动以及 OTC、助听器和餐食产品的订单流程。",
               "tags": [
-                "Healthcare",
-                "Functional Testing",
-                "Regression",
-                "E2E"
+                "医疗健康",
+                "呼叫中心",
+                "功能测试",
+                "端到端测试"
               ]
             },
             "hi": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>कॉल-सेंटर ऐप्लिकेशन का परीक्षण किया। सदस्य संवाद और OTC, Hearing Aid तथा Meals उत्पादों के ऑर्डर वर्कफ़्लो सत्यापित किए।",
               "tags": [
-                "Healthcare",
-                "Functional Testing",
-                "Regression",
-                "E2E"
+                "हेल्थकेयर",
+                "कॉल सेंटर",
+                "फंक्शनल परीक्षण",
+                "E2E परीक्षण"
               ]
             },
             "es": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>Lideré las pruebas de una aplicación de centro de llamadas. Validé las interacciones con los miembros y los flujos de pedidos de productos OTC, audífonos y comidas.</p>",
               "tags": [
-                "Healthcare",
-                "Functional Testing",
-                "Regression",
-                "E2E"
+                "Salud",
+                "Centro de llamadas",
+                "Pruebas funcionales",
+                "Pruebas E2E"
               ]
             },
             "ar": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>قدت اختبار تطبيق لمركز اتصال. تحققت من تفاعلات الأعضاء ومسارات طلب منتجات OTC والمعينات السمعية والوجبات.</p>",
               "tags": [
-                "Healthcare",
-                "Functional Testing",
-                "Regression",
-                "E2E"
+                "الرعاية الصحية",
+                "مركز اتصال",
+                "اختبار وظيفي",
+                "اختبار E2E"
               ]
             },
             "te": {
               "title": "{{Member Experience Portal}}",
-              "text": "<p>Led testing for a call-center application, validating member interactions and order workflows for OTC, Hearing Aid, and Meals products.</p>",
+              "text": "<p>కాల్-సెంటర్ అప్లికేషన్ పరీక్షలకు నాయకత్వం వహించాను. సభ్యుల పరస్పర చర్యలు, OTC, Hearing Aid, Meals ఉత్పత్తుల ఆర్డర్ వర్క్‌ఫ్లోలను ధృవీకరించాను.</p>",
               "tags": [
-                "Healthcare",
+                "హెల్త్‌కేర్",
+                "కాల్ సెంటర్",
+                "ఫంక్షనల్ పరీక్ష",
+                "E2E పరీక్ష"
+              ]
+            }
+          }
+        },
+        {
+          "id": 5,
+          "faIcon": "fa-solid fa-address-book",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "bgLight": "#0F766E",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>Client:</strong> Bluestar<br><strong>Role:</strong> QA Lead</p><p>Led CRM application testing, coordinating functional and regression cycles and validating compatibility across supported environments.</p>",
+              "tags": [
+                "CRM",
                 "Functional Testing",
-                "Regression",
-                "E2E"
+                "Regression Testing",
+                "Compatibility Testing"
+              ]
+            },
+            "zh": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>客户：</strong>Bluestar<br><strong>职责：</strong>QA 负责人</p><p>领导 CRM 应用测试，统筹功能和回归测试，并验证不同受支持环境下的兼容性。</p>",
+              "tags": [
+                "CRM",
+                "功能测试",
+                "回归测试",
+                "兼容性测试"
+              ]
+            },
+            "hi": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>ग्राहक:</strong> Bluestar<br><strong>भूमिका:</strong> QA लीड</p><p>CRM ऐप्लिकेशन परीक्षण का नेतृत्व किया, फंक्शनल और रिग्रेशन चक्रों का समन्वय किया तथा समर्थित वातावरणों में संगतता सत्यापित की।",
+              "tags": [
+                "CRM",
+                "फंक्शनल परीक्षण",
+                "रिग्रेशन परीक्षण",
+                "संगतता परीक्षण"
+              ]
+            },
+            "es": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>Cliente:</strong> Bluestar<br><strong>Rol:</strong> QA Lead</p><p>Lideré las pruebas de una aplicación CRM, coordinando ciclos funcionales y de regresión y validando la compatibilidad entre los entornos admitidos.</p>",
+              "tags": [
+                "CRM",
+                "Pruebas funcionales",
+                "Pruebas de regresión",
+                "Pruebas de compatibilidad"
+              ]
+            },
+            "ar": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>العميل:</strong> Bluestar<br><strong>الدور:</strong> قائد QA</p><p>قدت اختبار تطبيق CRM ونسقت دورات الاختبار الوظيفي والانحداري وتحققت من التوافق بين البيئات المدعومة.</p>",
+              "tags": [
+                "CRM",
+                "اختبار وظيفي",
+                "اختبار انحداري",
+                "اختبار التوافق"
+              ]
+            },
+            "te": {
+              "title": "{{Bluestar — BlueCRM}}",
+              "text": "<p><strong>క్లయింట్:</strong> Bluestar<br><strong>పాత్ర:</strong> QA లీడ్</p><p>CRM అప్లికేషన్ పరీక్షలకు నాయకత్వం వహించి, ఫంక్షనల్ మరియు రిగ్రెషన్ చక్రాలను సమన్వయం చేసి, మద్దతున్న వాతావరణాల్లో అనుకూలతను ధృవీకరించాను.</p>",
+              "tags": [
+                "CRM",
+                "ఫంక్షనల్ పరీక్ష",
+                "రిగ్రెషన్ పరీక్ష",
+                "అనుకూలత పరీక్ష"
+              ]
+            }
+          }
+        },
+        {
+          "id": 6,
+          "faIcon": "fa-solid fa-heart-pulse",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "bgLight": "#0F766E",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>Client:</strong> OSI Vision LLC<br><strong>Role:</strong> QA Engineer</p><p>Validated application workflows and hardware–software integration for a remote patient monitoring solution connected to FDA-approved medical devices.</p>",
+              "tags": [
+                "Remote Patient Monitoring",
+                "Medical Devices",
+                "Integration Testing",
+                "Workflow Validation"
+              ]
+            },
+            "zh": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>客户：</strong>OSI Vision LLC<br><strong>职责：</strong>QA 工程师</p><p>验证应用工作流及硬件与软件集成。该远程患者监测解决方案连接经 FDA 批准的医疗设备。</p>",
+              "tags": [
+                "远程患者监测",
+                "医疗设备",
+                "集成测试",
+                "工作流验证"
+              ]
+            },
+            "hi": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>ग्राहक:</strong> OSI Vision LLC<br><strong>भूमिका:</strong> QA इंजीनियर</p><p>FDA-अनुमोदित चिकित्सा उपकरणों से जुड़े रिमोट पेशेंट मॉनिटरिंग समाधान के ऐप्लिकेशन वर्कफ़्लो और हार्डवेयर-सॉफ़्टवेयर इंटीग्रेशन का सत्यापन किया।",
+              "tags": [
+                "रिमोट पेशेंट मॉनिटरिंग",
+                "चिकित्सा उपकरण",
+                "इंटीग्रेशन परीक्षण",
+                "वर्कफ़्लो सत्यापन"
+              ]
+            },
+            "es": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>Cliente:</strong> OSI Vision LLC<br><strong>Rol:</strong> Ingeniero de QA</p><p>Validé flujos de la aplicación e integración de hardware y software para una solución de monitorización remota de pacientes conectada a dispositivos médicos aprobados por la FDA.</p>",
+              "tags": [
+                "Monitorización remota de pacientes",
+                "Dispositivos médicos",
+                "Pruebas de integración",
+                "Validación de flujos"
+              ]
+            },
+            "ar": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>العميل:</strong> OSI Vision LLC<br><strong>الدور:</strong> مهندس QA</p><p>تحققت من مسارات التطبيق وتكامل الأجهزة والبرمجيات لحل مراقبة المرضى عن بُعد المتصل بأجهزة طبية معتمدة من FDA.</p>",
+              "tags": [
+                "مراقبة المرضى عن بُعد",
+                "أجهزة طبية",
+                "اختبار التكامل",
+                "التحقق من المسارات"
+              ]
+            },
+            "te": {
+              "title": "{{OSI Vision LLC — OsiLife}}",
+              "text": "<p><strong>క్లయింట్:</strong> OSI Vision LLC<br><strong>పాత్ర:</strong> QA ఇంజినీర్</p><p>FDA ఆమోదించిన వైద్య పరికరాలకు అనుసంధానమైన రిమోట్ పేషెంట్ మానిటరింగ్ పరిష్కారంలో అప్లికేషన్ వర్క్‌ఫ్లోలు మరియు హార్డ్‌వేర్-సాఫ్ట్‌వేర్ ఇంటిగ్రేషన్‌ను ధృవీకరించాను.</p>",
+              "tags": [
+                "రిమోట్ పేషెంట్ మానిటరింగ్",
+                "వైద్య పరికరాలు",
+                "ఇంటిగ్రేషన్ పరీక్ష",
+                "వర్క్‌ఫ్లో ధృవీకరణ"
+              ]
+            }
+          }
+        },
+        {
+          "id": 7,
+          "faIcon": "fa-solid fa-map-location-dot",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "bgLight": "#0F766E",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>Client:</strong> SRISYS INC<br><strong>Role:</strong> QA Engineer</p><p>A real-time location platform for zoos, aquariums, museums, galleries, theme parks, shopping malls, healthcare facilities, and other public spaces. Its customer-facing applications provide location-based services, while giving organizations insights to improve revenue, loyalty, and visitor satisfaction.</p>",
+              "tags": [
+                "Location-Based Services",
+                "Real-Time Location",
+                "Public Spaces",
+                "Functional Testing",
+                "E2E Testing"
+              ]
+            },
+            "zh": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>客户：</strong>SRISYS INC<br><strong>职责：</strong>QA 工程师</p><p>面向动物园、水族馆、博物馆、美术馆、主题公园、购物中心、医疗机构及其他公共场所的实时定位平台。面向客户的应用提供基于位置的服务，同时帮助机构获取洞察，以提升收入、忠诚度和访客满意度。</p>",
+              "tags": [
+                "基于位置的服务",
+                "实时定位",
+                "公共场所",
+                "功能测试",
+                "端到端测试"
+              ]
+            },
+            "hi": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>ग्राहक:</strong> SRISYS INC<br><strong>भूमिका:</strong> QA इंजीनियर</p><p>चिड़ियाघरों, एक्वेरियम, संग्रहालयों, कला दीर्घाओं, थीम पार्क, शॉपिंग मॉल, स्वास्थ्य सुविधाओं और अन्य सार्वजनिक स्थानों के लिए रियल-टाइम लोकेशन प्लेटफ़ॉर्म। ग्राहक ऐप लोकेशन-आधारित सेवाएँ देते हैं और संगठनों को राजस्व, वफादारी तथा आगंतुक संतुष्टि बढ़ाने के लिए जानकारी प्रदान करते हैं।",
+              "tags": [
+                "लोकेशन सेवाएँ",
+                "रियल-टाइम लोकेशन",
+                "सार्वजनिक स्थान",
+                "फंक्शनल परीक्षण",
+                "E2E परीक्षण"
+              ]
+            },
+            "es": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>Cliente:</strong> SRISYS INC<br><strong>Rol:</strong> Ingeniero de QA</p><p>Plataforma de ubicación en tiempo real para zoológicos, acuarios, museos, galerías, parques temáticos, centros comerciales, centros de salud y otros espacios públicos. Sus aplicaciones para clientes ofrecen servicios basados en la ubicación y datos para ayudar a las organizaciones a mejorar ingresos, fidelidad y satisfacción de visitantes.</p>",
+              "tags": [
+                "Servicios basados en ubicación",
+                "Ubicación en tiempo real",
+                "Espacios públicos",
+                "Pruebas funcionales",
+                "Pruebas E2E"
+              ]
+            },
+            "ar": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>العميل:</strong> SRISYS INC<br><strong>الدور:</strong> مهندس QA</p><p>منصة للمواقع الفورية تخدم حدائق الحيوان والأحواض المائية والمتاحف والمعارض ومدن الملاهي ومراكز التسوق والمنشآت الصحية وغيرها من الأماكن العامة. توفر تطبيقات العملاء خدمات تعتمد على الموقع ورؤى تساعد المؤسسات على تحسين الإيرادات والولاء ورضا الزوار.</p>",
+              "tags": [
+                "خدمات الموقع",
+                "الموقع الفوري",
+                "الأماكن العامة",
+                "اختبار وظيفي",
+                "اختبار E2E"
+              ]
+            },
+            "te": {
+              "title": "{{Pigeon Tech}}",
+              "text": "<p><strong>క్లయింట్:</strong> SRISYS INC<br><strong>పాత్ర:</strong> QA ఇంజినీర్</p><p>జూలు, అక్వేరియంలు, మ్యూజియంలు, గ్యాలరీలు, థీమ్ పార్కులు, షాపింగ్ మాల్స్, హెల్త్‌కేర్ కేంద్రాలు మరియు ఇతర ప్రజా ప్రదేశాల కోసం రియల్-టైమ్ లొకేషన్ ప్లాట్‌ఫారమ్. వినియోగదారుల యాప్‌లు లొకేషన్ ఆధారిత సేవలను అందిస్తాయి; సంస్థలకు ఆదాయం, విశ్వాసం, సందర్శకుల సంతృప్తిని మెరుగుపరచేందుకు అవగాహనను ఇస్తాయి.</p>",
+              "tags": [
+                "లొకేషన్ సేవలు",
+                "రియల్-టైమ్ లొకేషన్",
+                "ప్రజా ప్రదేశాలు",
+                "ఫంక్షనల్ పరీక్ష",
+                "E2E పరీక్ష"
+              ]
+            }
+          }
+        },
+        {
+          "id": 8,
+          "faIcon": "fa-solid fa-cart-shopping",
+          "faIconColors": {
+            "bg": "#0F766E",
+            "bgLight": "#0F766E",
+            "fill": "#FFFFFF",
+            "fillLight": "#FFFFFF"
+          },
+          "locales": {
+            "en": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>Client:</strong> Bluestar<br><strong>Role:</strong> QA Engineer</p><p>Tested e-commerce and content management systems, covering product catalog workflows, payment gateway integration, and regression cycles.</p>",
+              "tags": [
+                "E-commerce",
+                "CMS",
+                "Catalog Management",
+                "Payment Integration",
+                "Regression Testing"
+              ]
+            },
+            "zh": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>客户：</strong>Bluestar<br><strong>职责：</strong>QA 工程师</p><p>测试电子商务和内容管理系统，覆盖产品目录流程、支付网关集成和回归测试。</p>",
+              "tags": [
+                "电子商务",
+                "内容管理系统",
+                "目录管理",
+                "支付集成",
+                "回归测试"
+              ]
+            },
+            "hi": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>ग्राहक:</strong> Bluestar<br><strong>भूमिका:</strong> QA इंजीनियर</p><p>ई-कॉमर्स और कंटेंट मैनेजमेंट सिस्टम का परीक्षण किया, जिसमें उत्पाद कैटलॉग वर्कफ़्लो, पेमेंट गेटवे इंटीग्रेशन और रिग्रेशन चक्र शामिल थे।",
+              "tags": [
+                "ई-कॉमर्स",
+                "CMS",
+                "कैटलॉग प्रबंधन",
+                "पेमेंट इंटीग्रेशन",
+                "रिग्रेशन परीक्षण"
+              ]
+            },
+            "es": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>Cliente:</strong> Bluestar<br><strong>Rol:</strong> Ingeniero de QA</p><p>Probé sistemas de comercio electrónico y gestión de contenidos, incluidos los flujos del catálogo de productos, la integración de pasarelas de pago y los ciclos de regresión.</p>",
+              "tags": [
+                "Comercio electrónico",
+                "CMS",
+                "Gestión de catálogos",
+                "Integración de pagos",
+                "Pruebas de regresión"
+              ]
+            },
+            "ar": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>العميل:</strong> Bluestar<br><strong>الدور:</strong> مهندس QA</p><p>اختبرت أنظمة التجارة الإلكترونية وإدارة المحتوى، بما يشمل مسارات كتالوج المنتجات وتكامل بوابات الدفع ودورات الاختبار الانحداري.</p>",
+              "tags": [
+                "التجارة الإلكترونية",
+                "CMS",
+                "إدارة الكتالوج",
+                "تكامل الدفع",
+                "اختبار انحداري"
+              ]
+            },
+            "te": {
+              "title": "{{Bluestar — Webshop & CMS}}",
+              "text": "<p><strong>క్లయింట్:</strong> Bluestar<br><strong>పాత్ర:</strong> QA ఇంజినీర్</p><p>ఈ-కామర్స్ మరియు కంటెంట్ మేనేజ్‌మెంట్ సిస్టమ్‌లను పరీక్షించి, ఉత్పత్తి కేటలాగ్ వర్క్‌ఫ్లోలు, చెల్లింపు గేట్‌వే ఇంటిగ్రేషన్, రిగ్రెషన్ చక్రాలను కవర్ చేశాను.</p>",
+              "tags": [
+                "ఈ-కామర్స్",
+                "CMS",
+                "కేటలాగ్ నిర్వహణ",
+                "చెల్లింపు ఇంటిగ్రేషన్",
+                "రిగ్రెషన్ పరీక్ష"
               ]
             }
           }

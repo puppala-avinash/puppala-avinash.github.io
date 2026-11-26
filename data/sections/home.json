@@ -61,7 +61,7 @@
               "label": "हैदराबाद, भारत | क्वालिटी इंजीनियरिंग"
             },
             "zh": {
-              "label": "Hyderabad, India | Quality Engineering"
+              "label": "印度海得拉巴 | 质量工程"
             },
             "es": {
               "label": "Hyderabad, India | Ingeniería de calidad"
@@ -122,27 +122,27 @@
           "locales": {
             "en": {
               "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "text": "<p>With more than 13 years of experience in software quality assurance, I serve as Associate Manager – Quality Assurance at NB Healthcare Technologies, leading end-to-end QA strategy and execution for enterprise healthcare platforms.</p><p><strong>Core competencies</strong></p><ul><li>Functional, Integration, API, Mobile, Cross-Browser, and Performance Testing</li><li>Test automation with Playwright and JavaScript</li><li>Performance benchmarking and load testing with JMeter</li><li>Agile QA leadership and test strategy</li><li>Team development, stakeholder communication, and delivery alignment</li></ul><p>I specialize in strategic quality ownership, partnering with cross-functional teams to embed quality at every stage of the SDLC. From building automation-first pipelines to ensuring performance scalability under load, I aim to deliver high-impact QA solutions that align with both technical and business goals.</p><p>At NB Healthcare Technologies, I lead a talented team of QA engineers focused on driving test innovation, automation, and performance optimization. I am passionate about transforming QA from a reactive function into a proactive, strategic force that accelerates delivery and drives product excellence.</p><p>Hands-on experience with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits, including HRA, HSA, FSA, LPFSA, and DCFSA. I am based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
             },
             "zh": {
-              "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "label": "质量工程与测试自动化",
+              "text": "<p>我在软件质量保障领域拥有 13 年以上经验，目前担任 NB Healthcare Technologies 的质量保障副经理，负责企业级医疗健康平台的端到端 QA 策略与执行。</p><p><strong>核心能力</strong></p><ul><li>功能、集成、API、移动端、跨浏览器及性能测试</li><li>使用 Playwright 和 JavaScript 进行测试自动化</li><li>使用 JMeter 进行性能基准测试与负载测试</li><li>敏捷 QA 领导与测试策略</li><li>团队发展、利益相关方沟通与交付协同</li></ul><p>我专注于质量责任与质量战略，与跨职能团队合作，将质量融入 SDLC 的每个阶段。从构建自动化优先的流程到验证高负载下的性能扩展能力，我致力于提供兼顾技术与业务目标的高价值 QA 解决方案。</p><p>在 NB Healthcare Technologies，我带领 QA 工程师团队推动测试创新、自动化与性能优化。我希望将 QA 从被动职能转变为主动的战略力量，加快交付并提升产品质量。</p><p>我熟练使用 Playwright 和 JavaScript，具备性能测试、API 与 SQL 数据验证经验，并熟悉美国医疗福利，包括 HRA、HSA、FSA、LPFSA 和 DCFSA。现居印度海得拉巴。</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>下载简历</a></p>"
             },
             "hi": {
-              "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "label": "क्वालिटी इंजीनियरिंग और टेस्ट ऑटोमेशन",
+              "text": "<p>सॉफ्टवेयर क्वालिटी एश्योरेंस में 13 वर्षों से अधिक अनुभव के साथ, मैं NB Healthcare Technologies में गुणवत्ता आश्वासन के सहयोगी प्रबंधक के रूप में कार्यरत हूँ। यहाँ मैं एंटरप्राइज़ हेल्थकेयर प्लेटफ़ॉर्म के लिए एंड-टू-एंड QA रणनीति और निष्पादन का नेतृत्व करता हूँ।</p><p><strong>मुख्य दक्षताएँ</strong></p><ul><li>फंक्शनल, इंटीग्रेशन, API, मोबाइल, क्रॉस-ब्राउज़र और परफॉर्मेंस टेस्टिंग</li><li>Playwright और JavaScript के साथ टेस्ट ऑटोमेशन</li><li>JMeter से परफॉर्मेंस बेंचमार्किंग और लोड टेस्टिंग</li><li>एजाइल QA नेतृत्व और टेस्ट रणनीति</li><li>टीम विकास, हितधारक संचार और डिलीवरी समन्वय</li></ul><p>मैं रणनीतिक गुणवत्ता स्वामित्व पर ध्यान देता हूँ और SDLC के हर चरण में गुणवत्ता शामिल करने के लिए क्रॉस-फंक्शनल टीमों के साथ काम करता हूँ। ऑटोमेशन-फर्स्ट पाइपलाइन बनाने से लेकर लोड के अंतर्गत प्रदर्शन की स्केलेबिलिटी सुनिश्चित करने तक, मेरा लक्ष्य तकनीकी और व्यावसायिक उद्देश्यों के अनुरूप प्रभावी QA समाधान देना है।</p><p>NB Healthcare Technologies में मैं QA इंजीनियरों की टीम का नेतृत्व करता हूँ, जो टेस्ट नवाचार, ऑटोमेशन और प्रदर्शन अनुकूलन पर काम करती है। मेरा उद्देश्य QA को प्रतिक्रियात्मक कार्य से आगे बढ़ाकर ऐसी सक्रिय रणनीतिक शक्ति बनाना है जो डिलीवरी तेज करे और उत्पाद उत्कृष्टता बढ़ाए।</p><p>मुझे Playwright और JavaScript, परफॉर्मेंस टेस्टिंग, API और SQL सत्यापन तथा HRA, HSA, FSA, LPFSA और DCFSA सहित अमेरिकी हेल्थकेयर लाभों का व्यावहारिक अनुभव है। मैं हैदराबाद, भारत में रहता हूँ।</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>रिज़्यूमे डाउनलोड करें</a></p>"
             },
             "es": {
-              "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "label": "Ingeniería de calidad y automatización de pruebas",
+              "text": "<p>Con más de 13 años de experiencia en aseguramiento de la calidad del software, trabajo como gerente asociado de aseguramiento de calidad en NB Healthcare Technologies, donde lidero la estrategia y ejecución de QA de principio a fin para plataformas empresariales de salud.</p><p><strong>Competencias principales</strong></p><ul><li>Pruebas funcionales, de integración, API, móviles, entre navegadores y de rendimiento</li><li>Automatización de pruebas con Playwright y JavaScript</li><li>Análisis comparativo de rendimiento y pruebas de carga con JMeter</li><li>Liderazgo de QA ágil y estrategia de pruebas</li><li>Desarrollo de equipos, comunicación con partes interesadas y coordinación de entregas</li></ul><p>Me especializo en la gestión estratégica de la calidad y colaboro con equipos multidisciplinares para integrarla en cada etapa del SDLC. Desde crear procesos que priorizan la automatización hasta comprobar la escalabilidad del rendimiento bajo carga, busco ofrecer soluciones de QA de alto impacto alineadas con los objetivos técnicos y de negocio.</p><p>En NB Healthcare Technologies lidero un equipo de ingenieros de QA centrado en la innovación de pruebas, la automatización y la optimización del rendimiento. Me apasiona transformar QA, de una función reactiva, en una fuerza estratégica proactiva que acelere las entregas e impulse la excelencia del producto.</p><p>Tengo experiencia práctica con Playwright y JavaScript, pruebas de rendimiento, validación de API y SQL, y beneficios sanitarios de EE. UU., incluidos HRA, HSA, FSA, LPFSA y DCFSA. Vivo en Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Descargar currículum</a></p>"
             },
             "ar": {
-              "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "label": "هندسة الجودة وأتمتة الاختبارات",
+              "text": "<p>أمتلك أكثر من 13 عامًا من الخبرة في ضمان جودة البرمجيات، وأعمل حاليًا بمنصب مدير مساعد لضمان الجودة في NB Healthcare Technologies، حيث أقود استراتيجية QA وتنفيذها من البداية إلى النهاية لمنصات الرعاية الصحية المؤسسية.</p><p><strong>الكفاءات الأساسية</strong></p><ul><li>الاختبارات الوظيفية واختبارات التكامل وواجهات API والجوال والتوافق بين المتصفحات والأداء</li><li>أتمتة الاختبارات باستخدام Playwright وJavaScript</li><li>قياس الأداء واختبارات التحميل باستخدام JMeter</li><li>قيادة QA الرشيقة ووضع استراتيجية الاختبار</li><li>تطوير الفريق والتواصل مع أصحاب المصلحة ومواءمة التسليم</li></ul><p>أركز على الملكية الاستراتيجية للجودة، وأتعاون مع الفرق متعددة التخصصات لترسيخ الجودة في كل مرحلة من SDLC. ومن بناء مسارات عمل تعطي الأولوية للأتمتة إلى ضمان قابلية التوسع في الأداء تحت الحمل، أسعى إلى تقديم حلول QA مؤثرة تتوافق مع الأهداف التقنية والتجارية.</p><p>في NB Healthcare Technologies أقود فريقًا من مهندسي QA يركز على ابتكار الاختبارات والأتمتة وتحسين الأداء. وأسعى إلى تحويل QA من وظيفة تفاعلية إلى قوة استراتيجية استباقية تسرّع التسليم وتعزز تميز المنتجات.</p><p>لدي خبرة عملية في Playwright وJavaScript واختبارات الأداء والتحقق من API وSQL، إضافة إلى مزايا الرعاية الصحية الأمريكية مثل HRA وHSA وFSA وLPFSA وDCFSA. أقيم في حيدر آباد، الهند.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>تنزيل السيرة الذاتية</a></p>"
             },
             "te": {
-              "label": "Quality Engineering and test automation",
-              "text": "<p>Quality Engineering professional with 13+ years of experience across healthcare, enterprise applications, CRM, e-commerce, and remote patient monitoring. Currently an Associate QE Manager at NB Healthcare Technologies, leading test strategy, end-to-end validation, automation, and release quality.</p><p>Hands-on with Playwright and JavaScript, performance testing, API and SQL validation, and US healthcare benefits including HRA, HSA, FSA, LPFSA, and DCFSA. Based in Hyderabad, India.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>Download resume</a></p>"
+              "label": "క్వాలిటీ ఇంజినీరింగ్ మరియు టెస్ట్ ఆటోమేషన్",
+              "text": "<p>సాఫ్ట్‌వేర్ క్వాలిటీ అష్యూరెన్స్‌లో 13 సంవత్సరాలకు పైగా అనుభవంతో, నేను NB Healthcare Technologiesలో అసోసియేట్ మేనేజర్ – క్వాలిటీ అష్యూరెన్స్గా పనిచేస్తూ ఎంటర్‌ప్రైజ్ హెల్త్‌కేర్ ప్లాట్‌ఫారమ్‌లకు ఎండ్-టు-ఎండ్ QA వ్యూహం మరియు అమలును నడిపిస్తున్నాను.</p><p><strong>ప్రధాన నైపుణ్యాలు</strong></p><ul><li>ఫంక్షనల్, ఇంటిగ్రేషన్, API, మొబైల్, క్రాస్-బ్రౌజర్ మరియు పనితీరు పరీక్షలు</li><li>Playwright, JavaScriptతో టెస్ట్ ఆటోమేషన్</li><li>JMeterతో పనితీరు బెంచ్‌మార్కింగ్ మరియు లోడ్ టెస్టింగ్</li><li>అజైల్ QA నాయకత్వం మరియు పరీక్షా వ్యూహం</li><li>టీమ్ అభివృద్ధి, భాగస్వాములతో కమ్యూనికేషన్ మరియు డెలివరీ సమన్వయం</li></ul><p>వ్యూహాత్మక నాణ్యత బాధ్యతపై దృష్టి పెట్టి, SDLCలోని ప్రతి దశలో నాణ్యతను భాగం చేయడానికి వివిధ విభాగాల బృందాలతో కలిసి పనిచేస్తాను. ఆటోమేషన్-ఫస్ట్ పైప్‌లైన్‌ల నిర్మాణం నుంచి అధిక లోడ్‌లో పనితీరు విస్తరణ సామర్థ్యాన్ని నిర్ధారించడం వరకు, సాంకేతిక మరియు వ్యాపార లక్ష్యాలకు సరిపోయే ప్రభావవంతమైన QA పరిష్కారాలను అందించడమే నా లక్ష్యం.</p><p>NB Healthcare Technologiesలో టెస్ట్ ఆవిష్కరణ, ఆటోమేషన్, పనితీరు మెరుగుదలపై దృష్టి పెట్టే QA ఇంజినీర్ల బృందానికి నాయకత్వం వహిస్తున్నాను. QAను ప్రతిస్పందనాత్మక పనిగా కాకుండా డెలివరీని వేగవంతం చేసి ఉత్పత్తి నాణ్యతను పెంచే ముందస్తు వ్యూహాత్మక శక్తిగా మార్చడం నాకు ఇష్టం.</p><p>Playwright, JavaScript, పనితీరు పరీక్షలు, API మరియు SQL ధృవీకరణలో నాకు ప్రత్యక్ష అనుభవం ఉంది. HRA, HSA, FSA, LPFSA, DCFSA వంటి US హెల్త్‌కేర్ ప్రయోజనాలపై కూడా పరిజ్ఞానం ఉంది. నేను భారతదేశంలోని హైదరాబాద్‌లో నివసిస్తున్నాను.</p><p><a class=\"btn\" style=\"background-color: var(--theme-primary); color: var(--theme-texts-inv);\" href=\"/pdf/resume.pdf\" download=\"Puppala_Surya_Avinash_Resume.pdf\"><i class=\"fa-solid fa-file-arrow-down me-2\"></i>రెజ్యూమే డౌన్‌లోడ్ చేయండి</a></p>"
             }
           }
         }
@@ -180,24 +180,24 @@
               "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
             },
             "zh": {
-              "title": "{{Quality Engineering Leadership}}",
-              "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
+              "title": "{{质量工程领导}}",
+              "text": "负责医疗健康应用的测试规划、执行、缺陷管理与发布验证。"
             },
             "hi": {
-              "title": "{{Quality Engineering Leadership}}",
-              "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
+              "title": "{{क्वालिटी इंजीनियरिंग नेतृत्व}}",
+              "text": "हेल्थकेयर ऐप्लिकेशन के लिए टेस्ट योजना, निष्पादन, दोष प्रबंधन और रिलीज़ सत्यापन का नेतृत्व।"
             },
             "es": {
-              "title": "{{Quality Engineering Leadership}}",
-              "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
+              "title": "{{Liderazgo de ingeniería de calidad}}",
+              "text": "Liderazgo de la planificación, ejecución, gestión de defectos y validación de versiones para aplicaciones de salud."
             },
             "ar": {
-              "title": "{{Quality Engineering Leadership}}",
-              "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
+              "title": "{{قيادة هندسة الجودة}}",
+              "text": "قيادة تخطيط الاختبارات وتنفيذها وإدارة العيوب والتحقق من الإصدارات لتطبيقات الرعاية الصحية."
             },
             "te": {
-              "title": "{{Quality Engineering Leadership}}",
-              "text": "Leading test planning, execution, defect management, and release validation across healthcare applications."
+              "title": "{{క్వాలిటీ ఇంజినీరింగ్ నాయకత్వం}}",
+              "text": "హెల్త్‌కేర్ అప్లికేషన్‌ల కోసం పరీక్షా ప్రణాళిక, అమలు, లోపాల నిర్వహణ, విడుదల ధృవీకరణకు నాయకత్వం."
             }
           },
           "faIcon": "fa-solid fa-people-group"
@@ -210,24 +210,24 @@
               "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
             },
             "zh": {
-              "title": "{{Test Automation}}",
-              "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
+              "title": "{{测试自动化}}",
+              "text": "使用 Playwright、JavaScript 和页面对象模型构建可维护的端到端自动化。"
             },
             "hi": {
-              "title": "{{Test Automation}}",
-              "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
+              "title": "{{टेस्ट ऑटोमेशन}}",
+              "text": "Playwright, JavaScript और Page Object Model से मेंटेनेबल एंड-टू-एंड ऑटोमेशन।"
             },
             "es": {
-              "title": "{{Test Automation}}",
-              "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
+              "title": "{{Automatización de pruebas}}",
+              "text": "Automatización de extremo a extremo mantenible con Playwright, JavaScript y el patrón Page Object Model."
             },
             "ar": {
-              "title": "{{Test Automation}}",
-              "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
+              "title": "{{أتمتة الاختبارات}}",
+              "text": "بناء أتمتة مستدامة من البداية إلى النهاية باستخدام Playwright وJavaScript ونمط Page Object Model."
             },
             "te": {
-              "title": "{{Test Automation}}",
-              "text": "Building maintainable end-to-end automation with Playwright, JavaScript, and the Page Object Model."
+              "title": "{{టెస్ట్ ఆటోమేషన్}}",
+              "text": "Playwright, JavaScript, Page Object Modelతో నిర్వహణకు సులభమైన ఎండ్-టు-ఎండ్ ఆటోమేషన్."
             }
           },
           "faIcon": "fa-solid fa-code"
@@ -240,24 +240,24 @@
               "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
             },
             "zh": {
-              "title": "{{Healthcare Quality}}",
-              "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
+              "title": "{{医疗健康质量}}",
+              "text": "验证福利管理流程、计划规则、系统集成以及 Web 和移动端体验。"
             },
             "hi": {
-              "title": "{{Healthcare Quality}}",
-              "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
+              "title": "{{हेल्थकेयर गुणवत्ता}}",
+              "text": "लाभ प्रबंधन वर्कफ़्लो, योजना नियम, इंटीग्रेशन तथा वेब और मोबाइल अनुभवों का सत्यापन।"
             },
             "es": {
-              "title": "{{Healthcare Quality}}",
-              "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
+              "title": "{{Calidad en salud}}",
+              "text": "Validación de flujos de beneficios, reglas de planes, integraciones y experiencias web y móviles."
             },
             "ar": {
-              "title": "{{Healthcare Quality}}",
-              "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
+              "title": "{{جودة الرعاية الصحية}}",
+              "text": "التحقق من مسارات إدارة المزايا وقواعد الخطط والتكاملات وتجارب الويب والجوال."
             },
             "te": {
-              "title": "{{Healthcare Quality}}",
-              "text": "Validating benefits administration workflows, plan rules, integrations, and web and mobile experiences."
+              "title": "{{హెల్త్‌కేర్ నాణ్యత}}",
+              "text": "బెనిఫిట్స్ వర్క్‌ఫ్లోలు, ప్లాన్ నియమాలు, ఇంటిగ్రేషన్‌లు, వెబ్ మరియు మొబైల్ అనుభవాల ధృవీకరణ."
             }
           },
           "faIcon": "fa-solid fa-diagram-project"
@@ -270,24 +270,24 @@
               "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
             },
             "zh": {
-              "title": "{{Performance & Data}}",
-              "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
+              "title": "{{性能与数据}}",
+              "text": "使用 JMeter、BlazeMeter 和 Azure Load Testing 规划负载测试，并验证 API 与 SQL Server 数据。"
             },
             "hi": {
-              "title": "{{Performance & Data}}",
-              "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
+              "title": "{{प्रदर्शन और डेटा}}",
+              "text": "JMeter, BlazeMeter और Azure Load Testing से लोड टेस्ट की योजना; API और SQL Server डेटा का सत्यापन।"
             },
             "es": {
-              "title": "{{Performance & Data}}",
-              "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
+              "title": "{{Rendimiento y datos}}",
+              "text": "Planificación de pruebas de carga con JMeter, BlazeMeter y Azure Load Testing; validación de API y SQL Server."
             },
             "ar": {
-              "title": "{{Performance & Data}}",
-              "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
+              "title": "{{الأداء والبيانات}}",
+              "text": "تخطيط اختبارات التحميل باستخدام JMeter وBlazeMeter وAzure Load Testing والتحقق من API وSQL Server."
             },
             "te": {
-              "title": "{{Performance & Data}}",
-              "text": "Planning load tests with JMeter, BlazeMeter, and Azure Load Testing; validating APIs and SQL Server data."
+              "title": "{{పనితీరు మరియు డేటా}}",
+              "text": "JMeter, BlazeMeter, Azure Load Testingతో లోడ్ పరీక్షల ప్రణాళిక; API, SQL Server డేటా ధృవీకరణ."
             }
           },
           "faIcon": "fa-solid fa-vial"
@@ -319,7 +319,9 @@
       },
       "settings": {
         "max_items_per_row": 1,
-        "round_icons": true
+        "round_icons": true,
+        "aside_image": "images/content/avinash-quality-engineer.jpeg",
+        "aside_image_alt": "Puppala Surya Avinash — Quality Engineer"
       },
       "items": [
         {
@@ -334,27 +336,27 @@
             "zh": {
               "title": "英语",
               "level": "流利",
-              "text": "能够在专业和日常场合中流畅、自信地交流。"
+              "text": "能够在专业和日常场景中流畅、自信地沟通。"
             },
             "hi": {
               "title": "अंग्रेज़ी",
               "level": "धाराप्रवाह",
-              "text": "पेशेवर और रोज़मर्रा के माहौल में सहज और आत्मविश्वास से संवाद।"
+              "text": "पेशेवर और रोज़मर्रा के वातावरण में सहज और आत्मविश्वासपूर्ण संवाद।"
             },
             "es": {
               "title": "Inglés",
               "level": "Fluido",
-              "text": "Comunicación fluida y segura en entornos profesionales y cotidianos."
+              "text": "Comunicación fluida y segura en contextos profesionales y cotidianos."
             },
             "ar": {
               "title": "الإنجليزية",
-              "level": "بطلاقة",
+              "level": "طليق",
               "text": "تواصل سلس وواثق في البيئات المهنية واليومية."
             },
             "te": {
               "title": "ఆంగ్లం",
-              "level": "ప్రవీణం",
-              "text": "వృత్తిపరమైన మరియు రోజువారీ సందర్భాల్లో స్పష్టంగా, ఆత్మవిశ్వాసంతో సంభాషించగలను."
+              "level": "అనర్గళం",
+              "text": "వృత్తిపరమైన, రోజువారీ సందర్భాల్లో సహజంగా మరియు ఆత్మవిశ్వాసంతో సంభాషణ."
             }
           }
         },
@@ -370,27 +372,27 @@
             "zh": {
               "title": "印地语",
               "level": "流利",
-              "text": "能够在正式和日常场合中自然、轻松地交流。"
+              "text": "能够自然、自如地进行正式和非正式交流。"
             },
             "hi": {
               "title": "हिंदी",
               "level": "धाराप्रवाह",
-              "text": "औपचारिक और अनौपचारिक, दोनों परिस्थितियों में स्वाभाविक और सहज संवाद।"
+              "text": "औपचारिक और अनौपचारिक दोनों स्थितियों में स्वाभाविक बातचीत।"
             },
             "es": {
               "title": "hindi",
               "level": "Fluido",
-              "text": "Interacción natural y cómoda tanto en contextos formales como informales."
+              "text": "Comunicación natural y cómoda en situaciones formales e informales."
             },
             "ar": {
               "title": "الهندية",
-              "level": "بطلاقة",
-              "text": "تواصل طبيعي وسلس في الأجواء الرسمية وغير الرسمية."
+              "level": "طليق",
+              "text": "تواصل طبيعي ومريح في المواقف الرسمية وغير الرسمية."
             },
             "te": {
               "title": "హిందీ",
-              "level": "ప్రవీణం",
-              "text": "అధికారిక మరియు అనౌపచారిక సందర్భాల్లో సహజంగా, సులభంగా సంభాషించగలను."
+              "level": "అనర్గళం",
+              "text": "అధికారిక, అనధికారిక సందర్భాల్లో సహజమైన సంభాషణ."
             }
           }
         },
@@ -406,27 +408,27 @@
             "zh": {
               "title": "泰卢固语",
               "level": "母语",
-              "text": "母语水平，具备完整的语言能力和文化流利度。"
+              "text": "具备母语水平的语言能力及深厚的文化理解。"
             },
             "hi": {
               "title": "तेलुगु",
               "level": "मातृभाषा",
-              "text": "मातृभाषा पर पूर्ण अधिकार और भाषा व संस्कृति में सहज दक्षता।"
+              "text": "भाषा और संस्कृति की मूलभूत तथा पूर्ण समझ।"
             },
             "es": {
               "title": "télugu",
               "level": "Nativo",
-              "text": "Dominio nativo completo y plena fluidez lingüística y cultural."
+              "text": "Dominio nativo de la lengua y profundo conocimiento cultural."
             },
             "ar": {
               "title": "التيلوغوية",
               "level": "اللغة الأم",
-              "text": "إتقان كامل للغة الأم وطلاقة لغوية وثقافية."
+              "text": "إتقان أصيل للغة ومعرفة ثقافية راسخة."
             },
             "te": {
               "title": "తెలుగు",
               "level": "మాతృభాష",
-              "text": "తెలుగు నా మాతృభాష; భాషా, సాంస్కృతిక పరిజ్ఞానం సంపూర్ణంగా ఉంది."
+              "text": "భాషపై సంపూర్ణ పట్టు మరియు సాంస్కృతిక అవగాహన."
             }
           }
         }

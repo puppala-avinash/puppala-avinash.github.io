@@ -11,7 +11,6 @@
       "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
       "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
       "roles": [
-        "Associate QE Manager",
         "Quality Engineering Lead",
         "Test Automation Lead",
         "Healthcare QA Specialist",
@@ -19,63 +18,58 @@
       ]
     },
     "zh": {
-      "localized_name": "Puppala Surya Avinash",
-      "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
-      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "localized_name": "普帕拉·苏里亚·阿维纳什",
+      "localized_name_stylized": "<strong>{{普帕拉·苏里亚·阿维纳什}}</strong>",
+      "status_message_available_for_freelance": "拥有 13 年以上经验的质量工程专业人士",
       "roles": [
-        "Associate QE Manager",
-        "Quality Engineering Lead",
-        "Test Automation Lead",
-        "Healthcare QA Specialist",
-        "Playwright Automation Engineer"
+        "质量工程负责人",
+        "测试自动化负责人",
+        "医疗健康质量保障专家",
+        "Playwright 自动化工程师"
       ]
     },
     "hi": {
       "localized_name": "पुप्पला सूर्या अविनाश",
       "localized_name_stylized": "<strong>{{पुप्पला सूर्या अविनाश}}</strong>",
-      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "status_message_available_for_freelance": "13+ वर्षों के अनुभव वाले क्वालिटी इंजीनियरिंग पेशेवर",
       "roles": [
-        "Associate QE Manager",
-        "Quality Engineering Lead",
-        "Test Automation Lead",
-        "Healthcare QA Specialist",
-        "Playwright Automation Engineer"
+        "क्वालिटी इंजीनियरिंग लीड",
+        "टेस्ट ऑटोमेशन लीड",
+        "हेल्थकेयर QA विशेषज्ञ",
+        "Playwright ऑटोमेशन इंजीनियर"
       ]
     },
     "es": {
       "localized_name": "Puppala Surya Avinash",
-      "localized_name_stylized": "<strong>Puppala {{Surya Avinash}}</strong>",
-      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "localized_name_stylized": "<strong>{{Puppala Surya Avinash}}</strong>",
+      "status_message_available_for_freelance": "Profesional de ingeniería de calidad con más de 13 años de experiencia",
       "roles": [
-        "Associate QE Manager",
-        "Quality Engineering Lead",
-        "Test Automation Lead",
-        "Healthcare QA Specialist",
-        "Playwright Automation Engineer"
+        "Líder de ingeniería de calidad",
+        "Líder de automatización de pruebas",
+        "Especialista QA en salud",
+        "Ingeniero de automatización con Playwright"
       ]
     },
     "ar": {
-      "localized_name": "ببالا سوريا أفيناش",
-      "localized_name_stylized": "<strong>{{ببالا سوريا أفيناش}}</strong>",
-      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "localized_name": "بوبالا سوريا أفيناش",
+      "localized_name_stylized": "<strong>{{بوبالا سوريا أفيناش}}</strong>",
+      "status_message_available_for_freelance": "متخصص في هندسة الجودة بخبرة تزيد على 13 عامًا",
       "roles": [
-        "Associate QE Manager",
-        "Quality Engineering Lead",
-        "Test Automation Lead",
-        "Healthcare QA Specialist",
-        "Playwright Automation Engineer"
+        "قائد هندسة الجودة",
+        "قائد أتمتة الاختبارات",
+        "متخصص ضمان الجودة في الرعاية الصحية",
+        "مهندس أتمتة باستخدام Playwright"
       ]
     },
     "te": {
       "localized_name": "పుప్పల సూర్య అవినాష్",
       "localized_name_stylized": "<strong>{{పుప్పల సూర్య అవినాష్}}</strong>",
-      "status_message_available_for_freelance": "Quality Engineering professional with 13+ years of experience",
+      "status_message_available_for_freelance": "13 సంవత్సరాలకు పైగా అనుభవం ఉన్న క్వాలిటీ ఇంజినీరింగ్ నిపుణుడు",
       "roles": [
-        "Associate QE Manager",
-        "Quality Engineering Lead",
-        "Test Automation Lead",
-        "Healthcare QA Specialist",
-        "Playwright Automation Engineer"
+        "క్వాలిటీ ఇంజినీరింగ్ లీడ్",
+        "టెస్ట్ ఆటోమేషన్ లీడ్",
+        "హెల్త్‌కేర్ QA నిపుణుడు",
+        "Playwright ఆటోమేషన్ ఇంజినీర్"
       ]
     }
   }

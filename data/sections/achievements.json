@@ -67,38 +67,88 @@
         {
           "id": 1,
           "faIcon": "fa-solid fa-award",
+          "img": "images/awards/spot-october-2020.png",
+          "dateStart": {
+            "year": 2020,
+            "month": 10,
+            "day": 13
+          },
           "locales": {
             "en": {
-              "title": "{{SPOT Award}}",
+              "title": "{{SPOT Award — October 2020}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "Recognized for a special contribution to the successful release of the NationsInsurance Sales CRM (NIS CRM) within a short time period."
             },
             "zh": {
-              "title": "{{SPOT Award}}",
+              "title": "十月 {{2020 年 SPOT 奖}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "因在较短时间内成功发布 NationsInsurance Sales CRM (NIS CRM) 而获得特别贡献表彰。"
             },
             "hi": {
-              "title": "{{SPOT Award}}",
+              "title": "{{अक्टूबर 2020 SPOT पुरस्कार}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "कम समय में NationsInsurance Sales CRM (NIS CRM) को सफलतापूर्वक रिलीज़ करने में विशेष योगदान के लिए सम्मानित।"
             },
             "es": {
-              "title": "{{SPOT Award}}",
+              "title": "{{Premio SPOT — octubre de 2020}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "Reconocido por su contribución especial al lanzamiento exitoso de NationsInsurance Sales CRM (NIS CRM) en un plazo breve."
             },
             "ar": {
-              "title": "{{SPOT Award}}",
+              "title": "{{جائزة SPOT — أكتوبر 2020}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "تقديرًا للمساهمة المميزة في الإطلاق الناجح لـ NationsInsurance Sales CRM (NIS CRM) خلال فترة قصيرة."
             },
             "te": {
-              "title": "{{SPOT Award}}",
+              "title": "{{అక్టోబర్ 2020 SPOT అవార్డు}}",
               "institution": "NB Healthcare Technologies",
-              "text": "Recognized for production support contributions, identifying critical application defects, coordinating fixes with development teams, and supporting timely production deployments."
+              "text": "తక్కువ సమయంలో NationsInsurance Sales CRM (NIS CRM)ను విజయవంతంగా విడుదల చేయడంలో ప్రత్యేక సహకారానికి గుర్తింపు."
             }
-          }
+          },
+          "imageAlt": "SPOT Award — October 2020"
+        },
+        {
+          "id": 2,
+          "faIcon": "fa-solid fa-award",
+          "img": "images/awards/spot-april-2021.png",
+          "dateStart": {
+            "year": 2021,
+            "month": 4,
+            "day": 16
+          },
+          "locales": {
+            "en": {
+              "title": "{{SPOT Award — April 2021}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Recognized for special contributions to successful enhancements and bug fixes as part of the Support Team."
+            },
+            "zh": {
+              "title": "四月 {{2021 年 SPOT 奖}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "因作为支持团队成员为成功改进和缺陷修复作出的特别贡献而获得表彰。"
+            },
+            "hi": {
+              "title": "{{अप्रैल 2021 SPOT पुरस्कार}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "सपोर्ट टीम के हिस्से के रूप में सफल सुधारों और बग फिक्स में विशेष योगदान के लिए सम्मानित।"
+            },
+            "es": {
+              "title": "{{Premio SPOT — abril de 2021}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "Reconocido por sus contribuciones especiales a mejoras y correcciones de errores exitosas como parte del equipo de soporte."
+            },
+            "ar": {
+              "title": "{{جائزة SPOT — أبريل 2021}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "تقديرًا للمساهمات الخاصة في التحسينات الناجحة وإصلاح الأخطاء ضمن فريق الدعم."
+            },
+            "te": {
+              "title": "{{ఏప్రిల్ 2021 SPOT అవార్డు}}",
+              "institution": "NB Healthcare Technologies",
+              "text": "సపోర్ట్ టీమ్‌లో భాగంగా విజయవంతమైన మెరుగుదలలు, బగ్ పరిష్కారాల్లో ప్రత్యేక సహకారానికి గుర్తింపు."
+            }
+          },
+          "imageAlt": "SPOT Award — April 2021"
         }
       ]
     }

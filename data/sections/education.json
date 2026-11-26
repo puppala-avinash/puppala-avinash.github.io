@@ -88,7 +88,6 @@
           "id": 1,
           "categoryId": "category_academic",
           "faIcon": "fa-solid fa-graduation-cap",
-          "dateStart": {},
           "locales": {
             "en": {
               "title": "Bachelor of Technology ({{Information Technology}})",
@@ -98,41 +97,80 @@
               "text": "Bachelor of Technology in Information Technology."
             },
             "zh": {
-              "title": "Bachelor of Technology ({{Information Technology}})",
+              "title": "信息技术{{工学学士}}",
               "institution": "Sri Vasavi Institute of Engineering and Technology, JNTU Kakinada",
-              "province": "Andhra Pradesh",
-              "country": "India",
-              "text": "Bachelor of Technology in Information Technology."
+              "province": "安得拉邦",
+              "country": "印度",
+              "text": "获得信息技术工学学士学位。"
             },
             "hi": {
-              "title": "Bachelor of Technology ({{Information Technology}})",
+              "title": "{{सूचना प्रौद्योगिकी}} में बी.टेक.",
               "institution": "Sri Vasavi Institute of Engineering and Technology, JNTU Kakinada",
-              "province": "Andhra Pradesh",
-              "country": "India",
-              "text": "Bachelor of Technology in Information Technology."
+              "province": "आंध्र प्रदेश",
+              "country": "भारत",
+              "text": "सूचना प्रौद्योगिकी में बैचलर ऑफ टेक्नोलॉजी (B.Tech) की डिग्री।"
             },
             "es": {
-              "title": "Bachelor of Technology ({{Information Technology}})",
+              "title": "Grado en Ingeniería de {{Tecnologías de la Información}}",
               "institution": "Sri Vasavi Institute of Engineering and Technology, JNTU Kakinada",
               "province": "Andhra Pradesh",
               "country": "India",
-              "text": "Bachelor of Technology in Information Technology."
+              "text": "Título de Bachelor of Technology (B.Tech) en Tecnologías de la Información."
             },
             "ar": {
-              "title": "Bachelor of Technology ({{Information Technology}})",
+              "title": "بكالوريوس التكنولوجيا في {{تقنية المعلومات}}",
               "institution": "Sri Vasavi Institute of Engineering and Technology, JNTU Kakinada",
-              "province": "Andhra Pradesh",
-              "country": "India",
-              "text": "Bachelor of Technology in Information Technology."
+              "province": "ولاية أندرا براديش",
+              "country": "الهند",
+              "text": "درجة بكالوريوس التكنولوجيا (B.Tech) في تقنية المعلومات."
             },
             "te": {
-              "title": "Bachelor of Technology ({{Information Technology}})",
+              "title": "{{ఇన్ఫర్మేషన్ టెక్నాలజీ}}లో బ్యాచిలర్ ఆఫ్ టెక్నాలజీ",
               "institution": "Sri Vasavi Institute of Engineering and Technology, JNTU Kakinada",
-              "province": "Andhra Pradesh",
-              "country": "India",
-              "text": "Bachelor of Technology in Information Technology."
+              "province": "ఆంధ్రప్రదేశ్",
+              "country": "భారతదేశం",
+              "text": "ఇన్ఫర్మేషన్ టెక్నాలజీలో బ్యాచిలర్ ఆఫ్ టెక్నాలజీ (B.Tech) డిగ్రీ."
             }
           }
+        },
+        {
+          "id": 2,
+          "categoryId": "category_courses",
+          "faIcon": "fa-solid fa-certificate",
+          "img": "images/awards/bcs-istqb-foundation.jpg",
+          "locales": {
+            "en": {
+              "title": "{{ISTQB®-BCS Certified Tester}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "Foundation Level certification awarded 31 January 2017. Certificate No. 00323608; Candidate No. TQ35438082."
+            },
+            "zh": {
+              "title": "{{ISTQB®-BCS 认证测试人员}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "于 2017 年 1 月 31 日获得基础级认证。证书编号：00323608；考生编号：TQ35438082。"
+            },
+            "hi": {
+              "title": "{{ISTQB®-BCS प्रमाणित परीक्षक}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "31 जनवरी 2017 को Foundation Level प्रमाणन प्राप्त किया। प्रमाणपत्र संख्या: 00323608; उम्मीदवार संख्या: TQ35438082।"
+            },
+            "es": {
+              "title": "{{Probador certificado ISTQB®-BCS}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "Certificación de nivel Foundation obtenida el 31 de enero de 2017. Certificado n.º 00323608; candidato n.º TQ35438082."
+            },
+            "ar": {
+              "title": "{{مختبر معتمد ISTQB®-BCS}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "شهادة المستوى التأسيسي مُنحت في 31 يناير 2017. رقم الشهادة: 00323608؛ رقم المرشح: TQ35438082."
+            },
+            "te": {
+              "title": "{{ISTQB®-BCS సర్టిఫైడ్ టెస్టర్}}",
+              "institution": "BCS, The Chartered Institute for IT",
+              "text": "31 జనవరి 2017న Foundation Level సర్టిఫికేషన్ పొందారు. సర్టిఫికేట్ నంబర్: 00323608; అభ్యర్థి నంబర్: TQ35438082."
+            }
+          },
+          "imageAlt": "ISTQB®-BCS Certified Tester"
         }
       ]
     }

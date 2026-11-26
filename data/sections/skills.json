@@ -54,24 +54,24 @@
               "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
             },
             "zh": {
-              "label": "Quality Engineering toolkit",
-              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+              "label": "质量工程工具集",
+              "text": "<p>我的工作将质量策略与实践测试相结合，覆盖医疗健康产品、企业平台以及 Web 和移动应用。我使用以下工具和方法进行自动化、性能、API 和数据验证。</p>"
             },
             "hi": {
-              "label": "Quality Engineering toolkit",
-              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+              "label": "क्वालिटी इंजीनियरिंग टूलकिट",
+              "text": "<p>मेरा काम हेल्थकेयर उत्पादों, एंटरप्राइज़ प्लेटफ़ॉर्म और वेब व मोबाइल ऐप्लिकेशन के लिए गुणवत्ता रणनीति और व्यावहारिक परीक्षण को जोड़ता है। नीचे दिए गए टूल और तरीकों का उपयोग ऑटोमेशन, प्रदर्शन, API और डेटा सत्यापन के लिए करता हूँ।</p>"
             },
             "es": {
-              "label": "Quality Engineering toolkit",
-              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+              "label": "Herramientas de ingeniería de calidad",
+              "text": "<p>Combino la estrategia de calidad con pruebas prácticas para productos de salud, plataformas empresariales y aplicaciones web y móviles. Utilizo estas herramientas y métodos para automatización, rendimiento y validación de API y datos.</p>"
             },
             "ar": {
-              "label": "Quality Engineering toolkit",
-              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+              "label": "أدوات هندسة الجودة",
+              "text": "<p>يجمع عملي بين استراتيجية الجودة والاختبارات العملية لمنتجات الرعاية الصحية والمنصات المؤسسية وتطبيقات الويب والجوال. أستخدم الأدوات والأساليب التالية للأتمتة والأداء والتحقق من API والبيانات.</p>"
             },
             "te": {
-              "label": "Quality Engineering toolkit",
-              "text": "<p>My work combines quality strategy and hands-on testing for healthcare products, enterprise platforms, and web and mobile applications. I use the tools and methods below for automation, performance, API, and data validation.</p>"
+              "label": "క్వాలిటీ ఇంజినీరింగ్ టూల్‌కిట్",
+              "text": "<p>హెల్త్‌కేర్ ఉత్పత్తులు, ఎంటర్‌ప్రైజ్ ప్లాట్‌ఫారమ్‌లు, వెబ్ మరియు మొబైల్ అప్లికేషన్‌లలో నాణ్యత వ్యూహాన్ని ప్రత్యక్ష పరీక్షలతో కలిపి ఉపయోగిస్తాను. ఆటోమేషన్, పనితీరు, API, డేటా ధృవీకరణకు ఈ సాధనాలు మరియు పద్ధతులను వినియోగిస్తాను.</p>"
             }
           }
         }
@@ -85,19 +85,19 @@
           "title": "{{Automation}}"
         },
         "zh": {
-          "title": "{{Automation}}"
+          "title": "{{自动化}}"
         },
         "hi": {
-          "title": "{{Automation}}"
+          "title": "{{ऑटोमेशन}}"
         },
         "es": {
-          "title": "{{Automation}}"
+          "title": "{{Automatización}}"
         },
         "ar": {
-          "title": "{{Automation}}"
+          "title": "{{الأتمتة}}"
         },
         "te": {
-          "title": "{{Automation}}"
+          "title": "{{ఆటోమేషన్}}"
         }
       },
       "items": [
@@ -157,19 +157,19 @@
               "title": "Page Object Model (POM)"
             },
             "zh": {
-              "title": "Page Object Model (POM)"
+              "title": "页面对象模型 (POM)"
             },
             "hi": {
-              "title": "Page Object Model (POM)"
+              "title": "पेज ऑब्जेक्ट मॉडल (POM)"
             },
             "es": {
-              "title": "Page Object Model (POM)"
+              "title": "Modelo de objetos de página (POM)"
             },
             "ar": {
-              "title": "Page Object Model (POM)"
+              "title": "نموذج كائن الصفحة (POM)"
             },
             "te": {
-              "title": "Page Object Model (POM)"
+              "title": "పేజ్ ఆబ్జెక్ట్ మోడల్ (POM)"
             }
           }
         }
@@ -183,19 +183,19 @@
           "title": "{{Performance Testing}}"
         },
         "zh": {
-          "title": "{{Performance Testing}}"
+          "title": "{{性能测试}}"
         },
         "hi": {
-          "title": "{{Performance Testing}}"
+          "title": "{{प्रदर्शन परीक्षण}}"
         },
         "es": {
-          "title": "{{Performance Testing}}"
+          "title": "{{Pruebas de rendimiento}}"
         },
         "ar": {
-          "title": "{{Performance Testing}}"
+          "title": "{{اختبارات الأداء}}"
         },
         "te": {
-          "title": "{{Performance Testing}}"
+          "title": "{{పనితీరు పరీక్షలు}}"
         }
       },
       "items": [
@@ -281,19 +281,19 @@
           "title": "{{API & Database}}"
         },
         "zh": {
-          "title": "{{API & Database}}"
+          "title": "{{API 与数据库}}"
         },
         "hi": {
-          "title": "{{API & Database}}"
+          "title": "{{API और डेटाबेस}}"
         },
         "es": {
-          "title": "{{API & Database}}"
+          "title": "{{API y bases de datos}}"
         },
         "ar": {
-          "title": "{{API & Database}}"
+          "title": "{{API وقواعد البيانات}}"
         },
         "te": {
-          "title": "{{API & Database}}"
+          "title": "{{API మరియు డేటాబేస్}}"
         }
       },
       "items": [
@@ -305,19 +305,19 @@
               "title": "API Testing"
             },
             "zh": {
-              "title": "API Testing"
+              "title": "API 测试"
             },
             "hi": {
-              "title": "API Testing"
+              "title": "API परीक्षण"
             },
             "es": {
-              "title": "API Testing"
+              "title": "Pruebas de API"
             },
             "ar": {
-              "title": "API Testing"
+              "title": "اختبار API"
             },
             "te": {
-              "title": "API Testing"
+              "title": "API పరీక్ష"
             }
           }
         },
@@ -353,19 +353,19 @@
               "title": "SQL Queries"
             },
             "zh": {
-              "title": "SQL Queries"
+              "title": "SQL 查询"
             },
             "hi": {
-              "title": "SQL Queries"
+              "title": "SQL क्वेरी"
             },
             "es": {
-              "title": "SQL Queries"
+              "title": "Consultas SQL"
             },
             "ar": {
-              "title": "SQL Queries"
+              "title": "استعلامات SQL"
             },
             "te": {
-              "title": "SQL Queries"
+              "title": "SQL క్వెరీలు"
             }
           }
         }
@@ -379,19 +379,19 @@
           "title": "{{Test Management}}"
         },
         "zh": {
-          "title": "{{Test Management}}"
+          "title": "{{测试管理}}"
         },
         "hi": {
-          "title": "{{Test Management}}"
+          "title": "{{टेस्ट प्रबंधन}}"
         },
         "es": {
-          "title": "{{Test Management}}"
+          "title": "{{Gestión de pruebas}}"
         },
         "ar": {
-          "title": "{{Test Management}}"
+          "title": "{{إدارة الاختبارات}}"
         },
         "te": {
-          "title": "{{Test Management}}"
+          "title": "{{టెస్ట్ నిర్వహణ}}"
         }
       },
       "items": [
@@ -490,6 +490,30 @@
               "title": "Visual Studio Code"
             }
           }
+        },
+        {
+          "id": 5,
+          "faIcon": "fa-brands fa-jira",
+          "locales": {
+            "en": {
+              "title": "JIRA"
+            },
+            "zh": {
+              "title": "JIRA"
+            },
+            "hi": {
+              "title": "JIRA"
+            },
+            "es": {
+              "title": "JIRA"
+            },
+            "ar": {
+              "title": "JIRA"
+            },
+            "te": {
+              "title": "JIRA"
+            }
+          }
         }
       ]
     },
@@ -501,19 +525,19 @@
           "title": "{{Methods & Platforms}}"
         },
         "zh": {
-          "title": "{{Methods & Platforms}}"
+          "title": "{{方法与平台}}"
         },
         "hi": {
-          "title": "{{Methods & Platforms}}"
+          "title": "{{तरीके और प्लेटफ़ॉर्म}}"
         },
         "es": {
-          "title": "{{Methods & Platforms}}"
+          "title": "{{Métodos y plataformas}}"
         },
         "ar": {
-          "title": "{{Methods & Platforms}}"
+          "title": "{{المنهجيات والمنصات}}"
         },
         "te": {
-          "title": "{{Methods & Platforms}}"
+          "title": "{{పద్ధతులు మరియు ప్లాట్‌ఫారమ్‌లు}}"
         }
       },
       "items": [
@@ -525,19 +549,19 @@
               "title": "Agile / Scrum"
             },
             "zh": {
-              "title": "Agile / Scrum"
+              "title": "敏捷 / Scrum"
             },
             "hi": {
-              "title": "Agile / Scrum"
+              "title": "एजाइल / Scrum"
             },
             "es": {
-              "title": "Agile / Scrum"
+              "title": "Ágil / Scrum"
             },
             "ar": {
-              "title": "Agile / Scrum"
+              "title": "المنهجيات المرنة / Scrum"
             },
             "te": {
-              "title": "Agile / Scrum"
+              "title": "అజైల్ / Scrum"
             }
           }
         },
@@ -549,7 +573,7 @@
               "title": "SDLC / STLC"
             },
             "zh": {
-              "title": "SDLC / STLC"
+              "title": "软件开发生命周期 / 软件测试生命周期"
             },
             "hi": {
               "title": "SDLC / STLC"

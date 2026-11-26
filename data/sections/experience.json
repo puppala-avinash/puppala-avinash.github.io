@@ -60,7 +60,7 @@
           },
           "locales": {
             "en": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{Quality Engineering Lead}}",
               "institution": "NB Healthcare Technologies",
               "country": "Hyderabad, India",
               "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
@@ -83,118 +83,118 @@
               ]
             },
             "zh": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{质量工程负责人}}",
               "institution": "NB Healthcare Technologies",
-              "country": "Hyderabad, India",
-              "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
+              "country": "印度海得拉巴",
+              "text": "负责企业级医疗健康应用的质量工程工作，包括测试策略、功能与端到端验证、自动化、性能测试和发布质量。",
               "list": [
-                "Drive Playwright automation using JavaScript and the Page Object Model.",
-                "Validate APIs, SQL Server data, healthcare business rules, and web and mobile workflows.",
-                "Partner with Product Owners, Business Analysts, development, and business teams on refinement, defect resolution, and product improvements."
+                "使用 JavaScript 和 Page Object Model 推进 Playwright 自动化。",
+                "验证 API、SQL Server 数据、医疗业务规则以及 Web 和移动端工作流。",
+                "与产品负责人、业务分析师、开发和业务团队合作，参与需求细化、缺陷解决和产品改进。"
               ],
               "tags": [
-                "Quality Engineering",
+                "质量工程",
                 "Playwright",
                 "JavaScript",
                 "JMeter",
                 "BlazeMeter",
                 "Azure Load Testing",
                 "SQL Server",
-                "Healthcare",
-                "API Testing",
-                "Web & Mobile"
+                "医疗健康",
+                "API 测试",
+                "Web 与移动端"
               ]
             },
             "hi": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{क्वालिटी इंजीनियरिंग लीड}}",
               "institution": "NB Healthcare Technologies",
-              "country": "Hyderabad, India",
-              "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
+              "country": "हैदराबाद, भारत",
+              "text": "एंटरप्राइज़ हेल्थकेयर ऐप्लिकेशन में क्वालिटी इंजीनियरिंग का नेतृत्व—टेस्ट रणनीति, फंक्शनल और एंड-टू-एंड सत्यापन, ऑटोमेशन, प्रदर्शन परीक्षण और रिलीज़ गुणवत्ता सहित।",
               "list": [
-                "Drive Playwright automation using JavaScript and the Page Object Model.",
-                "Validate APIs, SQL Server data, healthcare business rules, and web and mobile workflows.",
-                "Partner with Product Owners, Business Analysts, development, and business teams on refinement, defect resolution, and product improvements."
+                "JavaScript और Page Object Model के साथ Playwright ऑटोमेशन को आगे बढ़ाया।",
+                "API, SQL Server डेटा, हेल्थकेयर व्यावसायिक नियमों तथा वेब और मोबाइल वर्कफ़्लो का सत्यापन किया।",
+                "आवश्यकताओं को बेहतर बनाने, दोषों के समाधान और उत्पाद सुधार के लिए Product Owners, Business Analysts, विकास और व्यावसायिक टीमों के साथ काम किया।"
               ],
               "tags": [
-                "Quality Engineering",
+                "क्वालिटी इंजीनियरिंग",
                 "Playwright",
                 "JavaScript",
                 "JMeter",
                 "BlazeMeter",
                 "Azure Load Testing",
                 "SQL Server",
-                "Healthcare",
-                "API Testing",
-                "Web & Mobile"
+                "हेल्थकेयर",
+                "API परीक्षण",
+                "वेब और मोबाइल"
               ]
             },
             "es": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{Líder de ingeniería de calidad}}",
               "institution": "NB Healthcare Technologies",
               "country": "Hyderabad, India",
-              "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
+              "text": "Lidero la ingeniería de calidad de aplicaciones empresariales de salud, incluida la estrategia de pruebas, la validación funcional y de extremo a extremo, la automatización, las pruebas de rendimiento y la calidad de las versiones.",
               "list": [
-                "Drive Playwright automation using JavaScript and the Page Object Model.",
-                "Validate APIs, SQL Server data, healthcare business rules, and web and mobile workflows.",
-                "Partner with Product Owners, Business Analysts, development, and business teams on refinement, defect resolution, and product improvements."
+                "Impulso la automatización con Playwright, JavaScript y el patrón Page Object Model.",
+                "Valido API, datos de SQL Server, reglas de negocio de salud y flujos web y móviles.",
+                "Colaboro con responsables de producto, analistas de negocio y equipos de desarrollo y negocio en el refinamiento, la resolución de defectos y las mejoras del producto."
               ],
               "tags": [
-                "Quality Engineering",
+                "Ingeniería de calidad",
                 "Playwright",
                 "JavaScript",
                 "JMeter",
                 "BlazeMeter",
                 "Azure Load Testing",
                 "SQL Server",
-                "Healthcare",
-                "API Testing",
-                "Web & Mobile"
+                "Salud",
+                "Pruebas de API",
+                "Web y móvil"
               ]
             },
             "ar": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{قائد هندسة الجودة}}",
               "institution": "NB Healthcare Technologies",
-              "country": "Hyderabad, India",
-              "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
+              "country": "حيدر آباد، الهند",
+              "text": "أقود هندسة الجودة لتطبيقات الرعاية الصحية المؤسسية، بما يشمل استراتيجية الاختبار والتحقق الوظيفي ومن البداية إلى النهاية والأتمتة واختبارات الأداء وجودة الإصدارات.",
               "list": [
-                "Drive Playwright automation using JavaScript and the Page Object Model.",
-                "Validate APIs, SQL Server data, healthcare business rules, and web and mobile workflows.",
-                "Partner with Product Owners, Business Analysts, development, and business teams on refinement, defect resolution, and product improvements."
+                "أقود أتمتة Playwright باستخدام JavaScript ونمط Page Object Model.",
+                "أتحقق من API وبيانات SQL Server وقواعد أعمال الرعاية الصحية ومسارات الويب والجوال.",
+                "أتعاون مع مالكي المنتجات ومحللي الأعمال وفرق التطوير والأعمال في تحسين المتطلبات وحل العيوب وتطوير المنتجات."
               ],
               "tags": [
-                "Quality Engineering",
+                "هندسة الجودة",
                 "Playwright",
                 "JavaScript",
                 "JMeter",
                 "BlazeMeter",
                 "Azure Load Testing",
                 "SQL Server",
-                "Healthcare",
-                "API Testing",
-                "Web & Mobile"
+                "الرعاية الصحية",
+                "اختبار API",
+                "الويب والجوال"
               ]
             },
             "te": {
-              "title": "{{Associate QE Manager}}",
+              "title": "{{క్వాలిటీ ఇంజినీరింగ్ లీడ్}}",
               "institution": "NB Healthcare Technologies",
-              "country": "Hyderabad, India",
-              "text": "Lead Quality Engineering across enterprise healthcare applications, including test strategy, functional and end-to-end validation, automation, performance testing, and release quality.",
+              "country": "హైదరాబాద్, భారతదేశం",
+              "text": "ఎంటర్‌ప్రైజ్ హెల్త్‌కేర్ అప్లికేషన్‌ల క్వాలిటీ ఇంజినీరింగ్‌కు నాయకత్వం వహిస్తూ పరీక్షా వ్యూహం, ఫంక్షనల్ మరియు ఎండ్-టు-ఎండ్ ధృవీకరణ, ఆటోమేషన్, పనితీరు పరీక్షలు, విడుదల నాణ్యతను చూసుకుంటాను.",
               "list": [
-                "Drive Playwright automation using JavaScript and the Page Object Model.",
-                "Validate APIs, SQL Server data, healthcare business rules, and web and mobile workflows.",
-                "Partner with Product Owners, Business Analysts, development, and business teams on refinement, defect resolution, and product improvements."
+                "JavaScript, Page Object Modelతో Playwright ఆటోమేషన్‌ను నడిపిస్తాను.",
+                "APIలు, SQL Server డేటా, హెల్త్‌కేర్ వ్యాపార నియమాలు, వెబ్ మరియు మొబైల్ వర్క్‌ఫ్లోలను ధృవీకరిస్తాను.",
+                "అవసరాల మెరుగుదల, లోపాల పరిష్కారం, ఉత్పత్తి మెరుగుదలల కోసం Product Owners, Business Analysts, డెవలప్‌మెంట్ మరియు వ్యాపార బృందాలతో కలిసి పనిచేస్తాను."
               ],
               "tags": [
-                "Quality Engineering",
+                "క్వాలిటీ ఇంజినీరింగ్",
                 "Playwright",
                 "JavaScript",
                 "JMeter",
                 "BlazeMeter",
                 "Azure Load Testing",
                 "SQL Server",
-                "Healthcare",
-                "API Testing",
-                "Web & Mobile"
+                "హెల్త్‌కేర్",
+                "API పరీక్ష",
+                "వెబ్ మరియు మొబైల్"
               ]
             }
           }
@@ -233,108 +233,108 @@
               ]
             },
             "zh": {
-              "title": "{{Associate Consultant}}",
+              "title": "{{助理顾问}}",
               "institution": "Vedic Systems",
-              "country": "Hyderabad, India",
-              "text": "Performed quality engineering for enterprise applications across CRM, remote patient monitoring, navigation and tracking, e-commerce, and content management.",
+              "country": "印度海得拉巴",
+              "text": "为 CRM、远程患者监测、导航与跟踪、电子商务和内容管理等企业应用提供质量工程服务。",
               "list": [
-                "Prepared scenarios and test cases from business requirements; executed functional, regression, integration, and system testing.",
-                "Validated data with SQL, supported API testing, tracked defects, and participated in release validation.",
-                "Selected projects: BlueCRM, OsiLife, Pigeon, and Webshop & CMS."
+                "根据业务需求编写测试场景和用例，执行功能、回归、集成和系统测试。",
+                "使用 SQL 验证数据，支持 API 测试，跟踪缺陷并参与发布验证。",
+                "代表项目：BlueCRM、OsiLife、Pigeon 和 Webshop & CMS。"
               ],
               "tags": [
-                "Functional Testing",
-                "Regression Testing",
-                "Integration Testing",
+                "功能测试",
+                "回归测试",
+                "集成测试",
                 "SQL",
-                "API Testing",
+                "API 测试",
                 "CRM",
-                "Healthcare",
-                "E-commerce"
+                "医疗健康",
+                "电子商务"
               ]
             },
             "hi": {
-              "title": "{{Associate Consultant}}",
+              "title": "{{एसोसिएट कंसल्टेंट}}",
               "institution": "Vedic Systems",
-              "country": "Hyderabad, India",
-              "text": "Performed quality engineering for enterprise applications across CRM, remote patient monitoring, navigation and tracking, e-commerce, and content management.",
+              "country": "हैदराबाद, भारत",
+              "text": "CRM, रिमोट पेशेंट मॉनिटरिंग, नेविगेशन और ट्रैकिंग, ई-कॉमर्स तथा कंटेंट मैनेजमेंट सहित एंटरप्राइज़ ऐप्लिकेशन के लिए क्वालिटी इंजीनियरिंग की।",
               "list": [
-                "Prepared scenarios and test cases from business requirements; executed functional, regression, integration, and system testing.",
-                "Validated data with SQL, supported API testing, tracked defects, and participated in release validation.",
-                "Selected projects: BlueCRM, OsiLife, Pigeon, and Webshop & CMS."
+                "बिज़नेस आवश्यकताओं से टेस्ट परिदृश्य और केस तैयार किए; फंक्शनल, रिग्रेशन, इंटीग्रेशन और सिस्टम परीक्षण किए।",
+                "SQL से डेटा सत्यापित किया, API परीक्षण में सहयोग दिया, दोष ट्रैक किए और रिलीज़ सत्यापन में भाग लिया।",
+                "चयनित प्रोजेक्ट: BlueCRM, OsiLife, Pigeon और Webshop & CMS।"
               ],
               "tags": [
-                "Functional Testing",
-                "Regression Testing",
-                "Integration Testing",
+                "फंक्शनल परीक्षण",
+                "रिग्रेशन परीक्षण",
+                "इंटीग्रेशन परीक्षण",
                 "SQL",
-                "API Testing",
+                "API परीक्षण",
                 "CRM",
-                "Healthcare",
-                "E-commerce"
+                "हेल्थकेयर",
+                "ई-कॉमर्स"
               ]
             },
             "es": {
-              "title": "{{Associate Consultant}}",
+              "title": "{{Consultor asociado}}",
               "institution": "Vedic Systems",
               "country": "Hyderabad, India",
-              "text": "Performed quality engineering for enterprise applications across CRM, remote patient monitoring, navigation and tracking, e-commerce, and content management.",
+              "text": "Realicé ingeniería de calidad para aplicaciones empresariales de CRM, monitorización remota de pacientes, navegación y seguimiento, comercio electrónico y gestión de contenidos.",
               "list": [
-                "Prepared scenarios and test cases from business requirements; executed functional, regression, integration, and system testing.",
-                "Validated data with SQL, supported API testing, tracked defects, and participated in release validation.",
-                "Selected projects: BlueCRM, OsiLife, Pigeon, and Webshop & CMS."
+                "Preparé escenarios y casos de prueba a partir de requisitos de negocio y ejecuté pruebas funcionales, de regresión, integración y sistema.",
+                "Validé datos con SQL, apoyé las pruebas de API, hice seguimiento de defectos y participé en la validación de versiones.",
+                "Proyectos seleccionados: BlueCRM, OsiLife, Pigeon y Webshop & CMS."
               ],
               "tags": [
-                "Functional Testing",
-                "Regression Testing",
-                "Integration Testing",
+                "Pruebas funcionales",
+                "Pruebas de regresión",
+                "Pruebas de integración",
                 "SQL",
-                "API Testing",
+                "Pruebas de API",
                 "CRM",
-                "Healthcare",
-                "E-commerce"
+                "Salud",
+                "Comercio electrónico"
               ]
             },
             "ar": {
-              "title": "{{Associate Consultant}}",
+              "title": "{{استشاري مشارك}}",
               "institution": "Vedic Systems",
-              "country": "Hyderabad, India",
-              "text": "Performed quality engineering for enterprise applications across CRM, remote patient monitoring, navigation and tracking, e-commerce, and content management.",
+              "country": "حيدر آباد، الهند",
+              "text": "نفذت أعمال هندسة الجودة لتطبيقات مؤسسية في CRM ومراقبة المرضى عن بُعد والملاحة والتتبع والتجارة الإلكترونية وإدارة المحتوى.",
               "list": [
-                "Prepared scenarios and test cases from business requirements; executed functional, regression, integration, and system testing.",
-                "Validated data with SQL, supported API testing, tracked defects, and participated in release validation.",
-                "Selected projects: BlueCRM, OsiLife, Pigeon, and Webshop & CMS."
+                "أعددت سيناريوهات وحالات اختبار من متطلبات الأعمال ونفذت اختبارات وظيفية وانحدارية وتكاملية واختبارات النظام.",
+                "تحققت من البيانات باستخدام SQL، ودعمت اختبار API، وتابعت العيوب وشاركت في التحقق من الإصدارات.",
+                "مشاريع مختارة: BlueCRM وOsiLife وPigeon وWebshop & CMS."
               ],
               "tags": [
-                "Functional Testing",
-                "Regression Testing",
-                "Integration Testing",
+                "اختبار وظيفي",
+                "اختبار انحداري",
+                "اختبار التكامل",
                 "SQL",
-                "API Testing",
+                "اختبار API",
                 "CRM",
-                "Healthcare",
-                "E-commerce"
+                "الرعاية الصحية",
+                "التجارة الإلكترونية"
               ]
             },
             "te": {
-              "title": "{{Associate Consultant}}",
+              "title": "{{అసోసియేట్ కన్సల్టెంట్}}",
               "institution": "Vedic Systems",
-              "country": "Hyderabad, India",
-              "text": "Performed quality engineering for enterprise applications across CRM, remote patient monitoring, navigation and tracking, e-commerce, and content management.",
+              "country": "హైదరాబాద్, భారతదేశం",
+              "text": "CRM, రిమోట్ పేషెంట్ మానిటరింగ్, నావిగేషన్ మరియు ట్రాకింగ్, ఈ-కామర్స్, కంటెంట్ మేనేజ్‌మెంట్ వంటి ఎంటర్‌ప్రైజ్ అప్లికేషన్‌లకు క్వాలిటీ ఇంజినీరింగ్ చేశాను.",
               "list": [
-                "Prepared scenarios and test cases from business requirements; executed functional, regression, integration, and system testing.",
-                "Validated data with SQL, supported API testing, tracked defects, and participated in release validation.",
-                "Selected projects: BlueCRM, OsiLife, Pigeon, and Webshop & CMS."
+                "వ్యాపార అవసరాల ఆధారంగా పరీక్షా దృశ్యాలు, కేసులు సిద్ధం చేసి ఫంక్షనల్, రిగ్రెషన్, ఇంటిగ్రేషన్, సిస్టమ్ పరీక్షలు నిర్వహించాను.",
+                "SQLతో డేటాను ధృవీకరించాను, API పరీక్షలకు సహకరించాను, లోపాలను ట్రాక్ చేసి విడుదల ధృవీకరణలో పాల్గొన్నాను.",
+                "ఎంచుకున్న ప్రాజెక్టులు: BlueCRM, OsiLife, Pigeon, Webshop & CMS."
               ],
               "tags": [
-                "Functional Testing",
-                "Regression Testing",
-                "Integration Testing",
+                "ఫంక్షనల్ పరీక్ష",
+                "రిగ్రెషన్ పరీక్ష",
+                "ఇంటిగ్రేషన్ పరీక్ష",
                 "SQL",
-                "API Testing",
+                "API పరీక్ష",
                 "CRM",
-                "Healthcare",
-                "E-commerce"
+                "హెల్త్‌కేర్",
+                "ఈ-కామర్స్"
               ]
             }
           }
